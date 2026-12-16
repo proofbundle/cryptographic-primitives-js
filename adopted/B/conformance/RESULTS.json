@@ -1,0 +1,269 @@
+{
+ "schema": "proofbundle-conformance-results/1",
+ "corpus_schema": "proofbundle-conformance-corpus/1",
+ "corpus_counts": {
+  "derived": 96,
+  "families": 36,
+  "kat": 49,
+  "total": 145
+ },
+ "ran": {
+  "vectors": 140,
+  "incl_slow": false,
+  "only": null
+ },
+ "outcome": {
+  "pass": 96,
+  "fail": 0,
+  "unsupported": 44,
+  "partial": 0
+ },
+ "families": {
+  "aead-chacha20poly1305": {
+   "total": 4,
+   "pass": 0,
+   "fail": 0,
+   "skip": 4,
+   "partial": 0
+  },
+  "aes-128-ctr": {
+   "total": 11,
+   "pass": 0,
+   "fail": 0,
+   "skip": 11,
+   "partial": 0
+  },
+  "aes-256-ctr": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "aes-block": {
+   "total": 3,
+   "pass": 0,
+   "fail": 0,
+   "skip": 3,
+   "partial": 0
+  },
+  "aes-block-decrypt": {
+   "total": 2,
+   "pass": 0,
+   "fail": 0,
+   "skip": 2,
+   "partial": 0
+  },
+  "blake2b": {
+   "total": 8,
+   "pass": 8,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "blake2s": {
+   "total": 9,
+   "pass": 9,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "blake3": {
+   "total": 13,
+   "pass": 13,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "chacha20": {
+   "total": 7,
+   "pass": 0,
+   "fail": 0,
+   "skip": 7,
+   "partial": 0
+  },
+  "chacha20-block": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "chacha20-drbg": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "ecdsa-p256-public": {
+   "total": 1,
+   "pass": 1,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "ecdsa-p256-sign": {
+   "total": 2,
+   "pass": 2,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "ecdsa-secp256k1-sign": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "ecdsa-secp256k1-verify": {
+   "total": 2,
+   "pass": 0,
+   "fail": 0,
+   "skip": 2,
+   "partial": 0
+  },
+  "ed25519-public": {
+   "total": 3,
+   "pass": 3,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "ed25519-sign": {
+   "total": 3,
+   "pass": 3,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "ed25519-verify": {
+   "total": 3,
+   "pass": 3,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "hkdf-sha256": {
+   "total": 4,
+   "pass": 4,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "hmac-drbg": {
+   "total": 2,
+   "pass": 0,
+   "fail": 0,
+   "skip": 2,
+   "partial": 0
+  },
+  "hmac-sha256": {
+   "total": 17,
+   "pass": 17,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "kex-x25519-hkdf": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "poly1305": {
+   "total": 1,
+   "pass": 0,
+   "fail": 0,
+   "skip": 1,
+   "partial": 0
+  },
+  "rng-quality": {
+   "total": 2,
+   "pass": 0,
+   "fail": 0,
+   "skip": 2,
+   "partial": 0
+  },
+  "sha256": {
+   "total": 16,
+   "pass": 16,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "sha3-256": {
+   "total": 2,
+   "pass": 2,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "sha3-512": {
+   "total": 2,
+   "pass": 2,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "sha512": {
+   "total": 11,
+   "pass": 11,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "shake128": {
+   "total": 1,
+   "pass": 1,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "shake256": {
+   "total": 1,
+   "pass": 1,
+   "fail": 0,
+   "skip": 0,
+   "partial": 0
+  },
+  "x25519": {
+   "total": 3,
+   "pass": 0,
+   "fail": 0,
+   "skip": 3,
+   "partial": 0
+  },
+  "x25519-public": {
+   "total": 2,
+   "pass": 0,
+   "fail": 0,
+   "skip": 2,
+   "partial": 0
+  }
+ },
+ "unsupported_families": [
+  "aead-chacha20poly1305",
+  "aes-128-ctr",
+  "aes-256-ctr",
+  "aes-block",
+  "aes-block-decrypt",
+  "chacha20",
+  "chacha20-block",
+  "chacha20-drbg",
+  "ecdsa-secp256k1-sign",
+  "ecdsa-secp256k1-verify",
+  "hmac-drbg",
+  "kex-x25519-hkdf",
+  "poly1305",
+  "rng-quality",
+  "x25519",
+  "x25519-public"
+ ],
+ "unverifiable_expectations": {},
+ "failures": [],
+ "run_digest_sha256": "6cd500da95da3372cd4dbd0fe113025576b15bfa64dd905ed8ccf3b1a57107dc",
+ "node": "v24.19.0"
+}

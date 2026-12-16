@@ -1,0 +1,114 @@
+{
+ "primitive": "hash-commitment",
+ "slug": "hash-commitment",
+ "category": "commitment",
+ "module": "repo/primitives/14-commitment/001-hash-commitment.js",
+ "ground_truth": {
+  "standard": "SHA-256 based commitment",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 3,
+  "adversarial": 1,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "gt-hashlib-0",
+   "class": "ground-truth",
+   "source": {
+    "document": "derived (hashlib)",
+    "citation": "commit = SHA-256(nonce || message)"
+   },
+   "input": {
+    "msg_hex": "49206f776520796f752035",
+    "nonce_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "dd4bfb69c964089b00b3e191f9a29766cd3232451406f2f100eb965fe70c3f40"
+   }
+  },
+  {
+   "id": "gt-hashlib-1",
+   "class": "ground-truth",
+   "source": {
+    "document": "derived (hashlib)",
+    "citation": "commit = SHA-256(nonce || message)"
+   },
+   "input": {
+    "msg_hex": "",
+    "nonce_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "630dcd2966c4336691125448bbb25b4ff412a49c732db2c8abc1b8581bd710dd"
+   }
+  },
+  {
+   "id": "gt-hashlib-2",
+   "class": "ground-truth",
+   "source": {
+    "document": "derived (hashlib)",
+    "citation": "commit = SHA-256(nonce || message)"
+   },
+   "input": {
+    "msg_hex": "68656c6c6f",
+    "nonce_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "fff8c5c34399b01ed894a789755a606be63801809aa65174db9afae926fb168f"
+   }
+  },
+  {
+   "id": "adv-reveal-ok",
+   "class": "adversarial",
+   "source": {
+    "document": "commitment contract",
+    "citation": "the honest reveal must verify"
+   },
+   "input": {
+    "msg_hex": "49206f776520796f752035",
+    "nonce_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "commitment_hex": "dd4bfb69c964089b00b3e191f9a29766cd3232451406f2f100eb965fe70c3f40"
+   },
+   "check": {
+    "type": "verify",
+    "expected": true
+   }
+  },
+  {
+   "id": "host-wrong-message",
+   "class": "hostile",
+   "source": {
+    "document": "binding",
+    "citation": "a different message must not verify"
+   },
+   "input": {
+    "msg_hex": "49206f776520796f752036",
+    "nonce_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "commitment_hex": "dd4bfb69c964089b00b3e191f9a29766cd3232451406f2f100eb965fe70c3f40"
+   },
+   "check": {
+    "type": "verify",
+    "expected": false
+   }
+  },
+  {
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "source": {
+    "document": "hiding",
+    "citation": "a short nonce weakens hiding; must throw"
+   },
+   "input": {
+    "msg_hex": "00",
+    "nonce_hex": "00000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

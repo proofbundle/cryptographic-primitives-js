@@ -1,0 +1,23 @@
+{
+ "schema": "proofbundle-lineage/1",
+ "generated_utc": "2026-11-21T05:50:15Z",
+ "roots": [
+  "4-adopted:0062:t_lineage.mjs",
+  "impl_manifest.json"
+ ],
+ "algorithm": {
+  "sha256": "from-scratch sha256.mjs",
+  "blake3": "from-scratch blake3.mjs",
+  "sha512": "node:crypto"
+ },
+ "counts": {
+  "files": 0,
+  "logical_names": 0,
+  "singleton": 0,
+  "identical_duplicate_groups": 0,
+  "drift_groups": 0
+ },
+ "files": {},
+ "drift": [],
+ "identical_duplicates": []
+}

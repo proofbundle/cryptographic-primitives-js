@@ -1,0 +1,88 @@
+{
+ "primitive": "hkdf",
+ "slug": "hkdf",
+ "category": "kdf",
+ "module": "repo/primitives/03-kdf/007-hkdf.js",
+ "ground_truth": {
+  "standard": "RFC 5869",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc5869-tc1",
+   "source": {
+    "document": "RFC 5869",
+    "citation": "Appendix A.1, test case 1"
+   },
+   "input": {
+    "ikm_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+    "salt_hex": "000102030405060708090a0b0c",
+    "info_hex": "f0f1f2f3f4f5f6f7f8f9",
+    "length": 42
+   },
+   "check": {
+    "type": "equal",
+    "hex": "3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf34007208d5b887185865"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "ikm_hex": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+    "salt_hex": "000102030405060708090a0b0c",
+    "info_hex": "f0f1f2f3f4f5f6f7f8f9",
+    "length": 82
+   },
+   "check": {
+    "type": "equal",
+    "hex": "3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf34007208d5b887185865b4b0a85a993b89b9b65683d60f0106d28fff039d0b6f3408900c0f2a9d4463de83622056be50a881"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "ikm_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "salt_hex": "",
+    "info_hex": "",
+    "length": 32
+   },
+   "check": {
+    "type": "equal",
+    "hex": "df7204546f1bee78b85324a7898ca119b387e01386d1aef037781d4a8a036aee"
+   }
+  },
+  {
+   "id": "host-overlong",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "ikm_hex": "00000000000000000000000000000000",
+    "salt_hex": "",
+    "info_hex": "",
+    "length": 8161
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

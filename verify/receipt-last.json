@@ -1,0 +1,4909 @@
+{
+ "spec": "PB-VERIFY-RECEIPT-1.0",
+ "when": "2026-12-17T05:29:02.530Z",
+ "seal_files": 2122,
+ "merkle_roots": {
+  "sha256": "4c0fb7d3e298e520174db9d262af78b924a30a8a5f15160166b16e36212ea2da",
+  "sha384": "8837ed149de66b973d1b1f586f1412e0cb83c91493296a1256824a0d254495f2b5047f3a8c19bb80ce0c025d70d9c74e",
+  "sha3-384": "2545bbbabff3f890c0d64eec3b88dc4e1ae90ec822ce716c7a5440ec64afa8fc64cfb9747f813f58d7390cf2884ccf19",
+  "blake3": "fdff4823f9a5bf7780b4420cc838b850f5bf60026c84029110920a0ed9bc0f46"
+ },
+ "results": [
+  {
+   "primitive": "md4",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "md4",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md4",
+   "id": "gt-80",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md4",
+   "id": "adv-long-1024",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md4",
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md5",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md5",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md5",
+   "id": "gt-message-digest",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "md5",
+   "id": "adv-node-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "md5",
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ripemd-160",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ripemd-160",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ripemd-160",
+   "id": "gt-message-digest",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ripemd-160",
+   "id": "adv-node-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "ripemd-160",
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-0",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-0",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-0",
+   "id": "adv-long-1024",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-0",
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sm3",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sm3",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sm3",
+   "id": "gt-two-block",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sm3",
+   "id": "adv-node-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sm3",
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ansi-x9-63-kdf",
+   "id": "adv-py-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "ansi-x9-63-kdf",
+   "id": "adv-py-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ansi-x9-63-kdf",
+   "id": "adv-py-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ansi-x9-63-kdf",
+   "id": "host-zero-length",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf-expand-label",
+   "id": "adv-py-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf-expand-label",
+   "id": "adv-py-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf-expand-label",
+   "id": "adv-py-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf-expand-label",
+   "id": "host-zero-length",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "pbkdf2",
+   "id": "gt-rfc7914-pbkdf2-1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "pbkdf2",
+   "id": "gt-rfc7914-pbkdf2-2",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1340
+  },
+  {
+   "primitive": "pbkdf2",
+   "id": "adv-node-pbkdf2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 33
+  },
+  {
+   "primitive": "pbkdf2",
+   "id": "host-zero-iterations",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "scrypt",
+   "id": "gt-rfc7914-vec1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "scrypt",
+   "id": "adv-node-scrypt",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 94
+  },
+  {
+   "primitive": "scrypt",
+   "id": "host-non-power-of-two",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3-keyed-mode",
+   "id": "adv-py-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3-keyed-mode",
+   "id": "adv-py-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3-keyed-mode",
+   "id": "adv-py-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3-keyed-mode",
+   "id": "host-short-key",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc-mac",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "cbc-mac",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc-mac",
+   "id": "host-partial-block",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "gt-rfc4493-ex1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "gt-rfc4493-ex2",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "gt-rfc4493-ex3",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "gt-rfc4493-ex4",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "adv-openssl-aes256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cmac-aes-cmac",
+   "id": "host-short-key",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "gmac",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "gmac",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "gmac",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "gmac",
+   "id": "host-short-iv",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "gt-nist-tc13",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "gt-nist-tc14",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "adv-node-gcm-aad",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "adv-node-gcm",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "adv-node-gcm-no-aad",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "aes-gcm",
+   "id": "host-short-iv",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20-poly1305",
+   "id": "adv-libsodium-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20-poly1305",
+   "id": "adv-libsodium-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20-poly1305",
+   "id": "adv-libsodium-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20-poly1305",
+   "id": "host-12-byte-nonce",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20-poly1305",
+   "id": "host-aad-changes-tag",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "chacha20-poly1305",
+   "id": "gt-rfc8439-282",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20-poly1305",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20-poly1305",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20-poly1305",
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "gt-fips197-c3",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "host-short-key",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "host-long-block",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "aes-256-rijndael",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "gt-hashlib-0",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "gt-hashlib-1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "gt-hashlib-2",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "adv-reveal-ok",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "host-wrong-message",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hash-commitment",
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "gt-split-2of3",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "gt-combine-02",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "gt-combine-12",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "gt-combine-01",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "host-duplicate-x",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "host-k-greater-n",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shamir-secret-sharing",
+   "id": "host-too-few-shares",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "secp256k1",
+   "id": "adv-node-verify",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 32
+  },
+  {
+   "primitive": "secp256k1",
+   "id": "host-tampered-r",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 29
+  },
+  {
+   "primitive": "secp256k1",
+   "id": "host-tampered-message",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 26
+  },
+  {
+   "primitive": "blake2b",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2b",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "466ms",
+   "ms": 466
+  },
+  {
+   "primitive": "blake2b",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2s",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "blake2s",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake2s",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "32ms",
+   "ms": 32
+  },
+  {
+   "primitive": "blake2s",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "blake3",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "31ms",
+   "ms": 31
+  },
+  {
+   "primitive": "blake3",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1048ms",
+   "ms": 1048
+  },
+  {
+   "primitive": "keccak-256",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-1",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "21ms",
+   "ms": 21
+  },
+  {
+   "primitive": "sha-1",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-224",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "27ms",
+   "ms": 27
+  },
+  {
+   "primitive": "sha-224",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-256",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "26ms",
+   "ms": 26
+  },
+  {
+   "primitive": "sha-256",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-384",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-384",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1015ms",
+   "ms": 1015
+  },
+  {
+   "primitive": "sha-384",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "966ms",
+   "ms": 966
+  },
+  {
+   "primitive": "sha-512-224",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1019ms",
+   "ms": 1019
+  },
+  {
+   "primitive": "sha-512-256",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha-512",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha-512",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1070ms",
+   "ms": 1070
+  },
+  {
+   "primitive": "sha-512",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "995ms",
+   "ms": 995
+  },
+  {
+   "primitive": "sha3-224",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1089ms",
+   "ms": 1089
+  },
+  {
+   "primitive": "sha3-256",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1371ms",
+   "ms": 1371
+  },
+  {
+   "primitive": "sha3-384",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1972ms",
+   "ms": 1972
+  },
+  {
+   "primitive": "sha3-512",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake128",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake128",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "966ms",
+   "ms": 966
+  },
+  {
+   "primitive": "shake128",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake256",
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "shake256",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "host-oddlength",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "shake256",
+   "id": "host-megabyte",
+   "class": "hostile",
+   "passed": true,
+   "detail": "1047ms",
+   "ms": 1047
+  },
+  {
+   "primitive": "shake256",
+   "id": "host-distinct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "tuplehash256",
+   "id": "gt-nist-sample5",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "tuplehash256",
+   "id": "adv-pycryptodome",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "tuplehash256",
+   "id": "adv-order-matters",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "tuplehash256",
+   "id": "host-zero-length",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf",
+   "id": "gt-rfc5869-tc1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "hkdf",
+   "id": "host-overlong",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "x25519",
+   "id": "gt-rfc7748-52",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "x25519",
+   "id": "gt-rfc7748-61-alice",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "x25519",
+   "id": "gt-rfc7748-61-shared",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "x25519",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "x25519",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 2
+  },
+  {
+   "primitive": "x25519",
+   "id": "adv-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "x25519",
+   "id": "host-low-order-zero-u",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "x25519",
+   "id": "host-short-scalar",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "poly1305",
+   "id": "gt-rfc8439-252",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "poly1305",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "poly1305",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "poly1305",
+   "id": "host-short-key",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "poly1305",
+   "id": "host-nonhex",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cbc",
+   "id": "host-misaligned",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cfb",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cfb",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "cfb",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "cfb",
+   "id": "host-misaligned",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ctr",
+   "id": "gt-sp800-38a-f51",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ctr",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ctr",
+   "id": "host-short-ctr",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ctr",
+   "id": "host-bad-key-len",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ecb",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ecb",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ecb",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ecb",
+   "id": "host-misaligned",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ofb",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ofb",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ofb",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ofb",
+   "id": "host-misaligned",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xts-aes",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "xts-aes",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xts-aes",
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xts-aes",
+   "id": "host-misaligned",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsaes-pkcs1-v1-5",
+   "id": "adv-node-decrypt",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 23
+  },
+  {
+   "primitive": "rsaes-pkcs1-v1-5",
+   "id": "host-tampered-ct",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 24
+  },
+  {
+   "primitive": "ecdsa",
+   "id": "gt-rfc6979-a25-sample",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 51
+  },
+  {
+   "primitive": "ecdsa",
+   "id": "adv-node-signature-accepted",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 113
+  },
+  {
+   "primitive": "ecdsa",
+   "id": "host-tampered-message",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 109
+  },
+  {
+   "primitive": "ecdsa",
+   "id": "host-altered-r",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 109
+  },
+  {
+   "primitive": "ecdsa",
+   "id": "host-zero-scalar",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "ed25519",
+   "id": "gt-rfc8032-t1",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 8
+  },
+  {
+   "primitive": "ed25519",
+   "id": "gt-rfc8032-t2",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 8
+  },
+  {
+   "primitive": "ed25519",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 7
+  },
+  {
+   "primitive": "ed25519",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 8
+  },
+  {
+   "primitive": "ed25519",
+   "id": "adv-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 9
+  },
+  {
+   "primitive": "ed25519",
+   "id": "host-tampered-sig",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 5
+  },
+  {
+   "primitive": "ed25519",
+   "id": "host-noncanonical-S",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "ed25519",
+   "id": "host-valid-sig",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 6
+  },
+  {
+   "primitive": "ed25519",
+   "id": "host-short-seed",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsassa-pkcs1-v1-5",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 23
+  },
+  {
+   "primitive": "rsassa-pkcs1-v1-5",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 24
+  },
+  {
+   "primitive": "rsassa-pkcs1-v1-5",
+   "id": "adv-verify-ok",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "rsassa-pkcs1-v1-5",
+   "id": "host-tampered-sig",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsassa-pkcs1-v1-5",
+   "id": "host-wrong-message",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsassa-pss",
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsassa-pss",
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "rsassa-pss",
+   "id": "host-tampered-sig",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "rsassa-pss",
+   "id": "host-wrong-salt-length",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20",
+   "id": "gt-rfc8439-block",
+   "class": "ground-truth",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20",
+   "id": "adv-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 1
+  },
+  {
+   "primitive": "chacha20",
+   "id": "adv-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20",
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "chacha20",
+   "id": "host-long-key",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20",
+   "id": "adv-libsodium-keystream-0",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20",
+   "id": "adv-libsodium-keystream-1",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20",
+   "id": "adv-libsodium-keystream-2",
+   "class": "adversarial",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  },
+  {
+   "primitive": "xchacha20",
+   "id": "host-12-byte-nonce",
+   "class": "hostile",
+   "passed": true,
+   "detail": "",
+   "ms": 0
+  }
+ ]
+}

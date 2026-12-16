@@ -1,0 +1,95 @@
+{
+  "agent": "coordinator",
+  "model": "claude-opus-5",
+  "key": "coordinator_identity.json",
+  "entries": [
+    {
+      "seq": 1,
+      "ts": "2026-07-27T08:12:36Z",
+      "action": "probe_node_hash_support",
+      "detail": "Confirmed node:crypto exposes sha3-256/384/512, shake128, shake256 via OpenSSL â€” usable as independent yardstick in tests only",
+      "result": "all 5 available"
+    },
+    {
+      "seq": 2,
+      "ts": "2026-07-27T08:20:00Z",
+      "action": "write_file",
+      "file": "crypto-core/keccak.mjs",
+      "detail": "From-scratch Keccak-f[1600]: theta/rho/pi/chi/iota, 24 rounds, BigInt 64-bit lanes, sponge with multi-rate padding; exports SHA3-256/384/512 and SHAKE128/256",
+      "lines": 133
+    },
+    {
+      "seq": 3,
+      "ts": "2026-07-27T08:22:00Z",
+      "action": "write_file",
+      "file": "crypto-core/keccak.test.mjs",
+      "detail": "11 message lengths x 3 SHA3 variants, 3 messages x 11 output lengths x 2 SHAKE variants, plus 3 hardcoded FIPS 202 KAT values",
+      "lines": 80
+    },
+    {
+      "seq": 4,
+      "ts": "2026-07-27T08:25:00Z",
+      "action": "run_test",
+      "cmd": "node crypto-core/keccak.test.mjs",
+      "result": "102 pass, 0 fail"
+    },
+    {
+      "seq": 5,
+      "ts": "2026-07-27T08:40:00Z",
+      "action": "write_file",
+      "file": "crypto-core/mlkem.mjs",
+      "detail": "From-scratch ML-KEM FIPS 203: NTT/inverse NTT, base-case multiply, zeta+gamma tables derived from zeta=17 mod 3329 at load, SampleNTT rejection sampling, CBD sampling, byte encode/decode, compress/decompress round-half-up, K-PKE keygen/encrypt/decrypt, ML-KEM keygen/encaps/decaps with non-short-circuit comparison and unconditional K-bar derivation. Replaces prior throwing scaffold.",
+      "lines": 431
+    },
+    {
+      "seq": 6,
+      "ts": "2026-07-27T08:44:00Z",
+      "action": "write_file",
+      "file": "crypto-core/mlkem.test.mjs",
+      "detail": "NTT invertibility (3 seeds), NTT-multiply vs independent schoolbook convolution (2 seeds), then per parameter set: size conformance, encaps/decaps agreement, determinism, tampered-ciphertext implicit rejection, distinct-seed distinctness",
+      "lines": 102
+    },
+    {
+      "seq": 7,
+      "ts": "2026-07-27T08:47:00Z",
+      "action": "run_test",
+      "cmd": "node crypto-core/mlkem.test.mjs",
+      "result": "35 pass, 0 fail",
+      "sizes": "512: ek=800 dk=1632 ct=768 | 768: ek=1184 dk=2400 ct=1088 | 1024: ek=1568 dk=3168 ct=1568"
+    },
+    {
+      "seq": 8,
+      "ts": "2026-07-27T08:55:00Z",
+      "action": "dispatch_agent",
+      "model": "claude-sonnet-5",
+      "task": "SHA-384/512 + BLAKE2b/BLAKE2s from scratch, own key + AIBOM + sealed worklog",
+      "status": "running"
+    },
+    {
+      "seq": 9,
+      "ts": "2026-07-27T09:05:00Z",
+      "action": "publish_artifact",
+      "url": "https://claude.ai/code/artifact/46278a35-5ef5-40ab-9f3a-9aecc443fe04",
+      "detail": "Rendered build status: primitives, test counts, verification argument, explicit limits section"
+    },
+    {
+      "seq": 10,
+      "ts": "2026-07-27T09:08:00Z",
+      "action": "self_correction",
+      "detail": "Applied the provenance requirement to dispatched agents but not to own work. No coordinator worklog existed until this file. Creating and sealing it now.",
+      "constraint_source": "user directive: every dialogue piece, tool call, and reasoning process logged and hashed"
+    },
+    {
+      "seq": 11,
+      "ts": "2026-07-29T01:31:07.037Z",
+      "action": "scope_change",
+      "detail": "User rejected keeping noble/PBX as fallback for Falcon512/SPHINCS+. Full removal required: strip PBX bundle and all noble dispatch from proofbundle.html entirely. Falcon512 and SPHINCS+-256 have no from-scratch implementation, so they will be REMOVED from the signature scheme table rather than left pointing at noble — an explicit capability reduction, not silently patched over."
+    },
+    {
+      "seq": 12,
+      "ts": "2026-07-29T01:31:07.053Z",
+      "action": "bug_found",
+      "detail": "First bundler attempt (crypto-core-bundle.gen.js) had a regex bug: Buffer.from(hexStr,\"hex\") replacement produced invalid JS when hexStr was an empty-string literal edge case. Caught by running the bundle in Node before touching proofbundle.html, not by assuming it worked."
+    }
+  ]
+}

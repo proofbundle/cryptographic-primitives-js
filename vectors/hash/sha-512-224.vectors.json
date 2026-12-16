@@ -1,0 +1,468 @@
+{
+ "primitive": "sha-512-224",
+ "slug": "sha-512-224",
+ "category": "hash",
+ "module": "primitives/01-hash/005-sha-512-224.js",
+ "ground_truth": {
+  "standard": "FIPS 180-4",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog",
+  "note": "ground-truth vectors are quoted; adversarial expectations are derived and labelled as such"
+ },
+ "counts": {
+  "ground-truth": 2,
+  "adversarial": 20,
+  "hostile": 4
+ },
+ "vectors": [
+  {
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "source": {
+    "document": "FIPS 180-4",
+    "citation": "published test vector, message ''"
+   },
+   "input": {
+    "ascii": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "6ed0dd02806fa89e25de060c19d3ac86cabb87d6a0ddd05c333b84f4"
+   }
+  },
+  {
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "source": {
+    "document": "FIPS 180-4",
+    "citation": "published test vector, message 'abc'"
+   },
+   "input": {
+    "ascii": "abc"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "4634270f707b6a54daae7530460842e20e37ed265ceee9a43e8924aa"
+   }
+  },
+  {
+   "id": "adv-00-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "message_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "6ed0dd02806fa89e25de060c19d3ac86cabb87d6a0ddd05c333b84f4"
+   }
+  },
+  {
+   "id": "adv-00-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 1
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "283bb59af7081ed08197227d8f65b9591ffe1155be43e9550e57f941"
+   }
+  },
+  {
+   "id": "adv-00-55",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 55
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "ac0d13f6085c6135786057982b50fbaad212710f556ebabfa2757a63"
+   }
+  },
+  {
+   "id": "adv-00-56",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 56
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "551d9c911c6775868f6b20c41c31fbf6793ad627a9efbfd9dd458461"
+   }
+  },
+  {
+   "id": "adv-00-63",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 63
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "20cdb71dffc46c9d509cc72e1be70a5aba6941f7a21b7a6954443a26"
+   }
+  },
+  {
+   "id": "adv-00-64",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 64
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "1319d9b322452068e6f43c0ed3da115fbeccc169711dbbaee2846f90"
+   }
+  },
+  {
+   "id": "adv-00-111",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 111
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "a23413341d5c14ac3dd1d7136796abe8d0e228f3e4ab4d3ed2c95902"
+   }
+  },
+  {
+   "id": "adv-00-112",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 112
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "1fea579628bc0eb589647ec098d5eae4c29d158ea8285ef6ae53810d"
+   }
+  },
+  {
+   "id": "adv-00-127",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 127
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "77c2440b21334a796b323fa29757fab6989a5f576a8959694d832e9a"
+   }
+  },
+  {
+   "id": "adv-00-128",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 128
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "9ae639d7038fa1946a6f032dc72cb38afb0de1765a82a31621196f44"
+   }
+  },
+  {
+   "id": "adv-00-255",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 255
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "23fb0092e45848ee79d6dc6f838b1a30775942d1535da59b2359d7a8"
+   }
+  },
+  {
+   "id": "adv-00-256",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 256
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "d8bbfb3d4f384a26f97b64ea0161086272203a618dc6eb4e1a87fded"
+   }
+  },
+  {
+   "id": "adv-00-447",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 447
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "6d14b712948b6c9a2f7af729e729832052f6dcbb1d3130caac3b206e"
+   }
+  },
+  {
+   "id": "adv-00-448",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 448
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "cca4d6eada3841a573c282e375af73fccc94b1c837b6e9a560b52226"
+   }
+  },
+  {
+   "id": "adv-00-1000",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 0,
+     "count": 1000
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "9109bfe74891b1fdc9ef4947024024fbd702c85df1756a016b136df7"
+   }
+  },
+  {
+   "id": "adv-ff-55",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 55
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "2a508c765971e2b2e9ead5eb22cd3bd5085019ea06696168116ea0c9"
+   }
+  },
+  {
+   "id": "adv-ff-63",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 63
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "9e542e68e53ab09d8bc3667cf1d3474dc99b2e296e967aa9f4e773b1"
+   }
+  },
+  {
+   "id": "adv-ff-111",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 111
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "2fa07bef40d27eaea8d7acb2fbeccd11b413ab51bd2a66e1a9a2c50b"
+   }
+  },
+  {
+   "id": "adv-ff-127",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 127
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "f29a04df47e6d1682b4a047308b02beb0e4dda23cf4d593ef0af4620"
+   }
+  },
+  {
+   "id": "adv-ff-1000",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node 24.19.0 crypto (OpenSSL 3.x), independent implementation; not quoted from a standard"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 1000
+    }
+   },
+   "check": {
+    "type": "equal",
+    "hex": "76da6e3999399f0716fb9f9c3db62a1a6263c894d630eec0c813e166"
+   }
+  },
+  {
+   "id": "host-nonhex",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "malformed hex must throw"
+   },
+   "input": {
+    "message_hex": "zz"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-oddlength",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "odd-length hex must throw"
+   },
+   "input": {
+    "message_hex": "abc"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-megabyte",
+   "class": "hostile",
+   "source": {
+    "document": "resource bound",
+    "citation": "1 MiB fill must complete within 20000 ms"
+   },
+   "input": {
+    "repeat": {
+     "byte": 255,
+     "count": 1048576
+    }
+   },
+   "check": {
+    "type": "time_bounded",
+    "max_ms": 20000
+   }
+  },
+  {
+   "id": "host-distinct",
+   "class": "hostile",
+   "source": {
+    "document": "negative control",
+    "citation": "distinct messages must not collide trivially"
+   },
+   "input": {
+    "ascii": "a"
+   },
+   "input2": {
+    "ascii": "b"
+   },
+   "check": {
+    "type": "distinct"
+   }
+  }
+ ]
+}

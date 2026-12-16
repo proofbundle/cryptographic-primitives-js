@@ -1,0 +1,111 @@
+{
+ "primitive": "xchacha20-poly1305",
+ "slug": "xchacha20-poly1305",
+ "category": "07-aead",
+ "module": "repo/primitives/07-aead/004-xchacha20-poly1305.js",
+ "ground_truth": {
+  "standard": "draft-irtf-cfrg-xchacha \u00a72.4",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "adv-libsodium-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "crypto_aead_xchacha20poly1305_ietf_encrypt"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000000000000000000000000000",
+    "aad_hex": "",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": ":8f3b945a51906dc8600de9f8962d00e6"
+   }
+  },
+  {
+   "id": "adv-libsodium-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "crypto_aead_xchacha20poly1305_ietf_encrypt"
+   },
+   "input": {
+    "key_hex": "0707070707070707070707070707070707070707070707070707070707070707",
+    "nonce_hex": "090909090909090909090909090909090909090909090909",
+    "aad_hex": "616164",
+    "data_hex": "78636861636861206d657373616765"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "c6118aeb1fc2184299777b4f091462:09efe7f42c293af603ef25d91dd47d36"
+   }
+  },
+  {
+   "id": "adv-libsodium-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "crypto_aead_xchacha20poly1305_ietf_encrypt"
+   },
+   "input": {
+    "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "nonce_hex": "000102030405060708090a0b0c0d0e0f1011121314151617",
+    "aad_hex": "000102030405060708090a0b0c0d0e0f",
+    "data_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "9ec30d7c94d78ba93b4d2cc5c75fa6e75b563ab6e9c30bfc670325ad21b0eb467e2794c765422f43fdbc8472e30c7d4d418bd06a7341cd2e3fa2a906b3da7acbf261bdf04cdc22c264166c8a172847ed09514ec9e7506bce0ec9672ced4c2d130e65172f737516ac8d6457bc5f6c3333404ebd88922e0d13b10824541bf4a7969224e0ce4f32cd5d0a11bdd88a3c730c66d5fb139e01b9963e2b97e1157a517f80102eb108b865523fd0f2e8f80c2bb6641b5a4ce738e980b76aca15b180ef6d3aa0576e39dedb25:b506c81c126f190e3dbbdb450c6794d1"
+   }
+  },
+  {
+   "id": "host-12-byte-nonce",
+   "class": "hostile",
+   "source": {
+    "document": "draft-irtf-cfrg-xchacha",
+    "citation": "12-byte nonce must be rejected"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000",
+    "aad_hex": "",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-aad-changes-tag",
+   "class": "hostile",
+   "source": {
+    "document": "AEAD contract",
+    "citation": "different AAD must give a different tag"
+   },
+   "input": {
+    "key_hex": "0707070707070707070707070707070707070707070707070707070707070707",
+    "nonce_hex": "090909090909090909090909090909090909090909090909",
+    "aad_hex": "",
+    "data_hex": "78636861636861206d657373616765"
+   },
+   "input2": {
+    "key_hex": "0707070707070707070707070707070707070707070707070707070707070707",
+    "nonce_hex": "090909090909090909090909090909090909090909090909",
+    "aad_hex": "00",
+    "data_hex": "78636861636861206d657373616765"
+   },
+   "check": {
+    "type": "distinct"
+   }
+  }
+ ]
+}

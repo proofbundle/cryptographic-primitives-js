@@ -1,0 +1,83 @@
+{
+ "primitive": "ctr",
+ "slug": "ctr",
+ "category": "mode",
+ "module": "repo/primitives/06-mode/005-ctr.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-38A \u00a76.5",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 1,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "gt-sp800-38a-f51",
+   "source": {
+    "document": "NIST SP 800-38A",
+    "citation": "Appendix F.5.1, CTR-AES128.Encrypt block 1"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "counter_hex": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+    "data_hex": "6bc1bee22e409f96e93d7e117393172a"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "874d6191b620e3261bef6864990db6ce"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "counter_hex": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+    "data_hex": "6bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e516bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e516bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e51"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "874d6191b620e3261bef6864990db6ce9806f66b7970fdff8617187bb9fffdff01ed7d9a56c9a8d95789b60a64297b6e46b1b3c8eef2345a4abd5e7750c325afdbccf91a3aca0e9819554e86e3d8b228f6b4ce0d53e2ad698d7dbe343826674a"
+   }
+  },
+  {
+   "id": "host-short-ctr",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "00000000000000000000000000000000",
+    "counter_hex": "000000000000000000000000000000",
+    "data_hex": "00"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-bad-key-len",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "00000000000000",
+    "counter_hex": "00000000000000000000000000000000",
+    "data_hex": "00"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

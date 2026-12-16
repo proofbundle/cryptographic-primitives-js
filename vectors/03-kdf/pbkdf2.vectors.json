@@ -1,0 +1,88 @@
+{
+ "primitive": "pbkdf2",
+ "slug": "pbkdf2",
+ "category": "03-kdf",
+ "module": "repo/primitives/03-kdf/005-pbkdf2.js",
+ "ground_truth": {
+  "standard": "RFC 8018 / RFC 7914",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 2,
+  "adversarial": 1,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc7914-pbkdf2-1",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7914 \u00a711",
+    "citation": "PBKDF2-HMAC-SHA256, P=\"passwd\", S=\"salt\", c=1, dkLen=64"
+   },
+   "input": {
+    "password_hex": "706173737764",
+    "salt_hex": "73616c74",
+    "iterations": 1,
+    "dklen": 64
+   },
+   "check": {
+    "type": "equal",
+    "hex": "55ac046e56e3089fec1691c22544b605f94185216dde0465e68b9d57c20dacbc49ca9cccf179b645991664b39d77ef317c71b845b1e30bd509112041d3a19783"
+   }
+  },
+  {
+   "id": "gt-rfc7914-pbkdf2-2",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7914 \u00a711",
+    "citation": "PBKDF2-HMAC-SHA256, c=80000"
+   },
+   "input": {
+    "password_hex": "50617373776f7264",
+    "salt_hex": "4e61436c",
+    "iterations": 80000,
+    "dklen": 64
+   },
+   "check": {
+    "type": "equal",
+    "hex": "4ddcd8f60b98be21830cee5ef22701f9641a4418d04c0414aeff08876b34ab56a1d425a1225833549adb841b51c9b3176a272bdebba1d078478f62b397f33c8d"
+   }
+  },
+  {
+   "id": "adv-node-pbkdf2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "PBKDF2-HMAC-SHA256, 4096 iterations"
+   },
+   "input": {
+    "password_hex": "70772d64696666",
+    "salt_hex": "73616c742d64696666",
+    "iterations": 4096,
+    "dklen": 32
+   },
+   "check": {
+    "type": "equal",
+    "hex": "58affc8d8f548ad82b6791d612769eef187f47906fbf2852e36765d1e534d85a"
+   }
+  },
+  {
+   "id": "host-zero-iterations",
+   "class": "hostile",
+   "source": {
+    "document": "RFC 8018",
+    "citation": "iteration count 0 is invalid and must throw"
+   },
+   "input": {
+    "password_hex": "00",
+    "salt_hex": "00",
+    "iterations": 0,
+    "dklen": 16
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

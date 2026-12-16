@@ -1,0 +1,102 @@
+{
+ "primitive": "ecdsa",
+ "slug": "ecdsa",
+ "category": "signature",
+ "module": "repo/primitives/11-signature/004-ecdsa.js",
+ "ground_truth": {
+  "standard": "RFC 6979 / FIPS 186-4",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 1,
+  "hostile": 3
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc6979-a25-sample",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 6979",
+    "citation": "Appendix A.2.5, P-256 / SHA-256 / \"sample\""
+   },
+   "input": {
+    "priv_hex": "C9AFA9D845BA75166B5C215767B1D6934E50C3DB36E89B127B8A622B120F6721",
+    "msg_hex": "73616d706c65"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "efd48b2aacb6a8fd1140dd9cd45e81d69d2c877b56aaf991c34d0ea84eaf3716:f7cb1c942d657c41d436c7a1b6e29f65f3e900dbb9aff4064dc4ab2f843acda8"
+   }
+  },
+  {
+   "id": "adv-node-signature-accepted",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node generated the key and signature; this implementation must accept it"
+   },
+   "input": {
+    "public_key_hex": "04197d4d7a4dc2d8e233c84eeffc23def8153ff37d5b45bb4d8874e1c5550cffc5522cf16a98ae857fe63120103d08f9ac3e8f87685aa1eb257946884cf2682999",
+    "msg_hex": "63726f73732d696d706c656d656e746174696f6e20646966666572656e7469616c",
+    "r_hex": "0dd4d8a1ee0d0cfc4bc6df20ef1be1e9076e3984c012c0846ff199dfe24608e0",
+    "s_hex": "fc8570e1f9150f3ec2623b34e644fa2787511b8349a7cd35931243a0310cead2"
+   },
+   "check": {
+    "type": "verify",
+    "expected": true
+   }
+  },
+  {
+   "id": "host-tampered-message",
+   "class": "hostile",
+   "source": {
+    "document": "signature contract",
+    "citation": "changed message must be rejected"
+   },
+   "input": {
+    "public_key_hex": "0460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299",
+    "msg_hex": "73616d706c33",
+    "r_hex": "efd48b2aacb6a8fd1140dd9cd45e81d69d2c877b56aaf991c34d0ea84eaf3716",
+    "s_hex": "f7cb1c942d657c41d436c7a1b6e29f65f3e900dbb9aff4064dc4ab2f843acda8"
+   },
+   "check": {
+    "type": "verify",
+    "expected": false
+   }
+  },
+  {
+   "id": "host-altered-r",
+   "class": "hostile",
+   "source": {
+    "document": "signature contract",
+    "citation": "one bit in r must be rejected"
+   },
+   "input": {
+    "public_key_hex": "0460fed4ba255a9d31c961eb74c6356d68c049b8923b61fa6ce669622e60f29fb67903fe1008b8bc99a41ae9e95628bc64f2f1b20c2d7e9f5177a3c294d4462299",
+    "msg_hex": "73616d706c65",
+    "r_hex": "eed48b2aacb6a8fd1140dd9cd45e81d69d2c877b56aaf991c34d0ea84eaf3716",
+    "s_hex": "f7cb1c942d657c41d436c7a1b6e29f65f3e900dbb9aff4064dc4ab2f843acda8"
+   },
+   "check": {
+    "type": "verify",
+    "expected": false
+   }
+  },
+  {
+   "id": "host-zero-scalar",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "private scalar 0 is invalid and must throw"
+   },
+   "input": {
+    "priv_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "msg_hex": "78"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

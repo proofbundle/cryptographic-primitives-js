@@ -1,0 +1,84 @@
+{
+ "primitive": "ansi-x9-63-kdf",
+ "slug": "ansi-x9-63-kdf",
+ "category": "03-kdf",
+ "module": "repo/primitives/03-kdf/010-ansi-x9-63-kdf.js",
+ "ground_truth": {
+  "standard": "ANSI X9.63 (SEC 1 \u00a73.6.1)",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-py-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "X963KDF over SHA-256"
+   },
+   "input": {
+    "shared_hex": "736861726564",
+    "shared_info_hex": "696e666f",
+    "length": 48
+   },
+   "check": {
+    "type": "equal",
+    "hex": "8b4bba5a51fea1b036b59d23ee5c7dea3d28f23d70a2c0bc5c5e44336ef7f0b170565912fb444b1a035bebc4fd759e56"
+   }
+  },
+  {
+   "id": "adv-py-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "X963KDF over SHA-256"
+   },
+   "input": {
+    "shared_hex": "0404040404040404040404040404040404040404040404040404040404040404",
+    "shared_info_hex": "",
+    "length": 32
+   },
+   "check": {
+    "type": "equal",
+    "hex": "f7dc5f786e57513fcef899b99d9fddece715687af182cf4c35ceb70c09b02915"
+   }
+  },
+  {
+   "id": "adv-py-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "X963KDF over SHA-256"
+   },
+   "input": {
+    "shared_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "shared_info_hex": "9988",
+    "length": 96
+   },
+   "check": {
+    "type": "equal",
+    "hex": "e280771876d2585c0bb7fc9fa6d199da402bd019b768f1f917cfcffbd795680aa91adcd87d860b016a0134261c2a4b029da6e68837c670ff87c11998a09801bf1dde794a5d30df66432c3e488af3627ef28c1075e723a6adab9e1327ecb83ef5"
+   }
+  },
+  {
+   "id": "host-zero-length",
+   "class": "hostile",
+   "source": {
+    "document": "SEC 1",
+    "citation": "length 0 is not a valid derivation"
+   },
+   "input": {
+    "shared_hex": "00",
+    "shared_info_hex": "",
+    "length": 0
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

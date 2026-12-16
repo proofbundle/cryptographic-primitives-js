@@ -1,0 +1,84 @@
+{
+ "primitive": "gmac",
+ "slug": "gmac",
+ "category": "04-mac",
+ "module": "repo/primitives/04-mac/002-gmac.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-38D \u00a77.1",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "AES-GCM with empty plaintext, tag over AAD only"
+   },
+   "input": {
+    "key_hex": "21a1d6dfd5cb7c8cacf034200a26d1842551860fa4d66d72dd26f560b8691db1",
+    "iv_hex": "96680599549d6a7ba7d7aeb7",
+    "aad_hex": "00112233"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "4a8cc0c5e1134d5e13a42dd1e0a5eed6"
+   }
+  },
+  {
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "AES-GCM with empty plaintext, tag over AAD only"
+   },
+   "input": {
+    "key_hex": "2d7a845e9364c0f026b28e100967b524",
+    "iv_hex": "d20232fb58860a0e8571eb14",
+    "aad_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "7374932b94c06046af5c52b9093e7c77"
+   }
+  },
+  {
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "AES-GCM with empty plaintext, tag over AAD only"
+   },
+   "input": {
+    "key_hex": "61cff76f993610af000c8ffd0473da20f594d9d4c61129e08358957ba781c20a",
+    "iv_hex": "90e1345b4b91a78c56b0df79",
+    "aad_hex": "aabbccddeeff00112233445566778899"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "ab7855a4e0af8d1d101cfb4bfb02968d"
+   }
+  },
+  {
+   "id": "host-short-iv",
+   "class": "hostile",
+   "source": {
+    "document": "SP 800-38D",
+    "citation": "non-96-bit IV must be rejected"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "iv_hex": "0000000000000000",
+    "aad_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

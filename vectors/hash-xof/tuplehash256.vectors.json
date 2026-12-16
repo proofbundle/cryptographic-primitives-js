@@ -1,0 +1,103 @@
+{
+ "primitive": "tuplehash256",
+ "slug": "tuplehash256",
+ "category": "hash-xof",
+ "module": "repo/primitives/02-hash-xof/003-tuplehash256.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-185 \u00a74.2",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-nist-sample5",
+   "class": "ground-truth",
+   "source": {
+    "document": "NIST SP 800-185",
+    "citation": "TupleHash256 sample #5: X1=000102, X2=101112131415, S=\"My Tuple App\", L=512"
+   },
+   "input": {
+    "tuples_hex": [
+     "000102",
+     "101112131415"
+    ],
+    "out_len": 64,
+    "customization": "My Tuple App"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "147c2191d5ed7efd98dbd96d7ab5a11692576f5fe2a5065f3e33de6bba9f3aa1c4e9a068a289c61c95aab30aee1e410b0b607de3620e24a4e3bf9852a1d4367e"
+   }
+  },
+  {
+   "id": "adv-pycryptodome",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (pycryptodome)",
+    "citation": "three-tuple including an empty element"
+   },
+   "input": {
+    "tuples_hex": [
+     "616263",
+     "646566",
+     ""
+    ],
+    "out_len": 32,
+    "customization": "My Tuple App"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "ef75109eddf064844ae94ce6d3c8b580c59f35c5b7581a6bc51667978764c743"
+   }
+  },
+  {
+   "id": "adv-order-matters",
+   "class": "adversarial",
+   "source": {
+    "document": "tuple separation",
+    "citation": "swapping tuple order must change the digest"
+   },
+   "input": {
+    "tuples_hex": [
+     "616263",
+     "646566"
+    ],
+    "out_len": 32,
+    "customization": ""
+   },
+   "input2": {
+    "tuples_hex": [
+     "646566",
+     "616263"
+    ],
+    "out_len": 32,
+    "customization": ""
+   },
+   "check": {
+    "type": "distinct"
+   }
+  },
+  {
+   "id": "host-zero-length",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "out_len 0 must throw"
+   },
+   "input": {
+    "tuples_hex": [
+     "00"
+    ],
+    "out_len": 0,
+    "customization": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

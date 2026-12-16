@@ -1,0 +1,17 @@
+{
+ "spec": "PB-SEAL-SIG-1.0.0",
+ "signed_file": "SEAL.json",
+ "signed_sha256": "0d1cecd23b37652df4e42e8177b04d0f5a788201e6f7a9a32d60e5f4e40416f4",
+ "signed_bytes": 1077360,
+ "identity_binding": "local seal key -- AI-BOM identity binding pending export from the client",
+ "signatures": {
+  "Ed25519": {
+   "public_key_fingerprint_sha256": "d6aeb1a6e6eef88ad4a599ec854598e6badc3d421ef5f4d14863664236c22e33",
+   "signature_b64": "qAfTt8FFsi54QfKkBJn1X5tZDPvDubFzJ5fp0mQD3rPN9krS9K+UF1C20dm1bMWoWz7dj1UqJnMULDrc41RZAg=="
+  },
+  "ECDSA-P256-SHA256": {
+   "public_key_fingerprint_sha256": "90e97de637f826168e4fca639d7fc3b32219141199d889c4e5be81774ab1ac47",
+   "signature_b64": "MEYCIQCSy9ecXfRsOwAvmQ3xMDH1F6dBOu+8L2zDxEGg/K8r4AIhAL85cpVPaaNP2Bdt2SxoqYEF7JjSCnvl2p4Pm3uwyLNp"
+  }
+ }
+}

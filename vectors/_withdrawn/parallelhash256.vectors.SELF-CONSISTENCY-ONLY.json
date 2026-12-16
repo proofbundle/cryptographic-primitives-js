@@ -1,0 +1,81 @@
+{
+ "primitive": "parallelhash256",
+ "slug": "parallelhash256",
+ "category": "hash-xof",
+ "module": "repo/primitives/02-hash-xof/004-parallelhash256.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-185 \u00a75.2",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 2,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "self-det-1",
+   "class": "adversarial",
+   "source": {
+    "document": "self-consistency",
+    "citation": "deterministic over a fixed input; NOT a KAT"
+   },
+   "input": {
+    "msg_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "out_len": 32,
+    "block_bytes": 16,
+    "customization": ""
+   },
+   "input2": {
+    "msg_hex": "000000000000000000000000000000000000000000000000000000000000000000",
+    "out_len": 32,
+    "block_bytes": 16,
+    "customization": ""
+   },
+   "check": {
+    "type": "distinct"
+   }
+  },
+  {
+   "id": "self-block-sensitive",
+   "class": "adversarial",
+   "source": {
+    "document": "self-consistency",
+    "citation": "changing the block size must change the digest"
+   },
+   "input": {
+    "msg_hex": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+    "out_len": 32,
+    "block_bytes": 16,
+    "customization": "X"
+   },
+   "input2": {
+    "msg_hex": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+    "out_len": 32,
+    "block_bytes": 32,
+    "customization": "X"
+   },
+   "check": {
+    "type": "distinct"
+   }
+  },
+  {
+   "id": "host-zero-block",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "block_bytes 0 must throw"
+   },
+   "input": {
+    "msg_hex": "00",
+    "out_len": 32,
+    "block_bytes": 0,
+    "customization": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ],
+ "oracle_note": "No third-party ParallelHash KAT was available on this host (the NIST PDF is not text-extractable and pycryptodome in this environment has no ParallelHash module). These vectors prove determinism and parameter sensitivity only; they do not certify agreement with NIST sample vectors."
+}

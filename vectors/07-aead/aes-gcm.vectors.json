@@ -1,0 +1,129 @@
+{
+ "primitive": "aes-gcm",
+ "slug": "aes-gcm",
+ "category": "07-aead",
+ "module": "repo/primitives/07-aead/001-aes-gcm.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-38D",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 2,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-nist-tc13",
+   "class": "ground-truth",
+   "source": {
+    "document": "NIST SP 800-38D",
+    "citation": "GCM test case 13, K=0^256, IV=0^96, empty P and A"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "iv_hex": "000000000000000000000000",
+    "pt_hex": "",
+    "aad_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "530f8afbc74536b9a963b4f1c4cb738b"
+   }
+  },
+  {
+   "id": "gt-nist-tc14",
+   "class": "ground-truth",
+   "source": {
+    "document": "NIST SP 800-38D",
+    "citation": "GCM test case 14, one all-zero plaintext block"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "iv_hex": "000000000000000000000000",
+    "pt_hex": "00000000000000000000000000000000",
+    "aad_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "cea7403d4d606b6e074ec5d3baf39d18d0d1c8a799996bf0265b98b5d48ab919"
+   }
+  },
+  {
+   "id": "adv-node-gcm-aad",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "zero key and IV, 16-byte zero AAD -- the AAD must change the tag"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "iv_hex": "000000000000000000000000",
+    "pt_hex": "00000000000000000000000000000000",
+    "aad_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "cea7403d4d606b6e074ec5d3baf39d18ae9b1771dba9cf62b39be017940330b4"
+   }
+  },
+  {
+   "id": "adv-node-gcm",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "AES-256-GCM, random key/IV, non-empty AAD"
+   },
+   "input": {
+    "key_hex": "533231ca74e1df8729259d8214e4902f70d793eb6e29a42d3ea4b3951e1f82f8",
+    "iv_hex": "722e37153cc40679a7849e7c",
+    "pt_hex": "67636d20646966666572656e7469616c207061796c6f6164",
+    "aad_hex": "6173736f6369617465642064617461"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "b73bfe89668dd85f2d1049580edc2196c8efc8b7ee3336fd0b9577a20e4048aee1b6de112f33cc58"
+   }
+  },
+  {
+   "id": "adv-node-gcm-no-aad",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "same ciphertext without AAD must differ"
+   },
+   "input": {
+    "key_hex": "533231ca74e1df8729259d8214e4902f70d793eb6e29a42d3ea4b3951e1f82f8",
+    "iv_hex": "722e37153cc40679a7849e7c",
+    "pt_hex": "67636d20646966666572656e7469616c207061796c6f6164",
+    "aad_hex": ""
+   },
+   "input2": {
+    "key_hex": "533231ca74e1df8729259d8214e4902f70d793eb6e29a42d3ea4b3951e1f82f8",
+    "iv_hex": "722e37153cc40679a7849e7c",
+    "pt_hex": "67636d20646966666572656e7469616c207061796c6f6164",
+    "aad_hex": "6173736f6369617465642064617461"
+   },
+   "check": {
+    "type": "distinct"
+   }
+  },
+  {
+   "id": "host-short-iv",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "non-96-bit IV must throw, never silently truncate"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "iv_hex": "0000000000000000",
+    "pt_hex": "00",
+    "aad_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

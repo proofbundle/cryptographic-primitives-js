@@ -1,0 +1,95 @@
+{
+ "primitive": "poly1305",
+ "slug": "poly1305",
+ "category": "mac",
+ "module": "repo/primitives/04-mac/003-poly1305.js",
+ "ground_truth": {
+  "standard": "RFC 8439 \u00a72.5",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc8439-252",
+   "source": {
+    "document": "RFC 8439",
+    "citation": "\u00a72.5.2 Poly1305 example"
+   },
+   "input": {
+    "key_hex": "85d6be7857556d337f4452fe42d506a80103808afb0db2fd4abff6af4149f51b",
+    "msg_hex": "43727970746f6772617068696320466f72756d2052657365617263682047726f7570"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "a8061dc1305136c6c22b8baf0c0127a9"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (openssl POLY1305)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "msg_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "00000000000000000000000000000000"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (openssl POLY1305)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "msg_hex": "00000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "45005481390004a93400b4d02f0064fc"
+   }
+  },
+  {
+   "id": "host-short-key",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "00000000000000000000000000000000000000000000000000000000000000",
+    "msg_hex": "00"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-nonhex",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "msg_hex": "yy"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "note": "public keys of the seal key pair for this public copy (generated 2026-12-17); private halves are held privately",
+ "ed25519": {
+  "public_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAXwq9rGpAP5gCkvNN5Kn8RS2hmiXOaMv24pNSHPUGiZY=\n-----END PUBLIC KEY-----\n"
+ },
+ "ecdsa-p256": {
+  "public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5bZ1K14s2cUt/R6EaGKKmgudZYcu\nM0Lgi8Z4bvHq4kExiuGaPcFzd8m9rHy+1hGSoOdfw0FxrVfaX1k7zCDZNA==\n-----END PUBLIC KEY-----\n"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "primitive": "x25519",
+ "slug": "x25519",
+ "category": "key-exchange",
+ "module": "repo/primitives/10-key-exchange/003-x25519.js",
+ "ground_truth": {
+  "standard": "RFC 7748",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 3,
+  "adversarial": 3,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc7748-52",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7748",
+    "citation": "\u00a75.2 X25519 test vector"
+   },
+   "input": {
+    "scalar_hex": "a546e36bf0527c9d3b16154b82465edd62144c0ac1fc5a18506a2244ba449ac4",
+    "u_hex": "e6db6867583030db3594c1a424b15f7c726624ec26b3353b10a903a6d0ab1c4c"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "c3da55379de9c6908e94ea4df28d084f32eccf03491c71f754b4075577a28552"
+   }
+  },
+  {
+   "id": "gt-rfc7748-61-alice",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7748",
+    "citation": "\u00a76.1 Alice public key from scalar"
+   },
+   "input": {
+    "scalar_hex": "77076d0a7318a57d3c16c17251b26645df4c2f87ebc0992ab177fba51db92c2a",
+    "u_hex": "0900000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "8520f0098930a754748b7ddcb43ef75a0dbf3a0d26381af4eba4a98eaa9b4e6a"
+   }
+  },
+  {
+   "id": "gt-rfc7748-61-shared",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7748",
+    "citation": "\u00a76.1 shared secret Alice x Bob"
+   },
+   "input": {
+    "scalar_hex": "77076d0a7318a57d3c16c17251b26645df4c2f87ebc0992ab177fba51db92c2a",
+    "u_hex": "de9edb7d7b7dc1b4d35b61c2ece435373f8343c85b78674dadfc7e146f882b4f"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "4a5d9d5ba4ce2de1728e3bf480350f25e07e21c947d19e3376f09b3c1e161742"
+   }
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent X25519 implementation"
+   },
+   "input": {
+    "scalar_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "u_hex": "0900000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "2fe57da347cd62431528daac5fbb290730fff684afc4cfc2ed90995f58cb3b74"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent X25519 implementation"
+   },
+   "input": {
+    "scalar_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "u_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "96186d56afdbfeda62f0d07168fa8b142b3d8530e9705fd818cfd33591ea927f"
+   }
+  },
+  {
+   "id": "adv-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent X25519 implementation"
+   },
+   "input": {
+    "scalar_hex": "0100000000000000000000000000000000000000000000000000000000000000",
+    "u_hex": "0900000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "2fe57da347cd62431528daac5fbb290730fff684afc4cfc2ed90995f58cb3b74"
+   }
+  },
+  {
+   "id": "host-low-order-zero-u",
+   "class": "hostile",
+   "source": {
+    "document": "RFC 7748 \u00a76.1",
+    "citation": "all-zero u yields all-zero output; must not throw or leak"
+   },
+   "input": {
+    "scalar_hex": "a546e36bf0527c9d3b16154b82465edd62144c0ac1fc5a18506a2244ba449ac4",
+    "u_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+   }
+  },
+  {
+   "id": "host-short-scalar",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "wrong length must throw"
+   },
+   "input": {
+    "scalar_hex": "00000000000000000000000000000000000000000000000000000000000000",
+    "u_hex": "0900000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

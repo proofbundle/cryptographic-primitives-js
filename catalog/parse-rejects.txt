@@ -1,0 +1,443 @@
+     BLAKE2bp,                                Parallel BLAKE2        512, 256        Current
+     Skein-256, Skein-                        SHA-3 finalist,        Up to 1024      Unbroken; not
+     512, Skein-1024                          Threefish-based                        standardized
+     RIPEMD-128,                              RIPEMD family          128 to 320         Legacy
+     RIPEMD-256,
+     Poseidon,                                Arithmetization-       Field elements     Used in zero-knowledge
+     Rescue, Rescue-                          Arithmetization-       Field elements     Used in zero-knowledge
+  Non-cryptographic hashes, listed so they are never mistaken for the above: CRC32,
+                                                                     level (bits)
+                                                                   level (bits)
+     cSHAKE128, cSHAKE256                          NIST SP 800-    128, 256       SHAKE with function-name
+                                                   185                            and customization strings
+     KMAC128, KMAC256                              NIST SP 800-    128, 256       Keccak-based MAC and
+                                                   185                            PRF
+     TupleHash128,                                 NIST SP 800-    128, 256       Unambiguous hashing of
+     ParallelHash128,                              NIST SP 800-    128, 256       Parallelizable over long
+     KangarooTwelve (K12),                         Keccak team,    128, 256       Reduced-round Keccak,
+     KT128, KT256                                  IRTF CFRG                      tree hashing
+     TurboSHAKE128,                                Keccak team,    128, 256       Reduced-round SHAKE
+     Ascon-Hash256, Ascon-                         NIST SP 800-    128            Lightweight family
+     XOF128, Ascon-CXOF128                         232
+     Argon2i, Argon2d                         RFC 9106            Password hashing   Current
+                                                                  variants
+     Lyra2, Catena                            Password Hashing    Memory-hard        Niche
+                                              Competition         password
+                                                                  hashing
+     KDF in counter,                          NIST SP 800-108     Key derivation     Current
+     TLS 1.2 PRF, TLS 1.3                     RFC 5246, RFC       Protocol key       Current in TLS
+     HMAC (HMAC-SHA-256,                      RFC 2104, FIPS    Hash-based              Current
+     HMAC-SHA-512, and so                     198-1
+     on)
+     KMAC128, KMAC256                         NIST SP 800-185   Keccak-based            Current
+     SipHash-2-4, SipHash-1-3                 Aumasson and      Short-input keyed       Current for hash-
+                                              Bernstein         PRF                     table keys
+     BLAKE2 keyed mode,                       RFC 7693,         Keyed hash              Current
+     UMAC, VMAC                               RFC 4418          Universal hashing       Niche
+                                                             (bits)
+     AES-128, AES-192,                   FIPS 197            128      128, 192, 256   Current
+     Threefish-256,                      Skein               256,     Equal to        Tweakable; unbroken
+     -512, -1024                         specification       512,     block
+                                                             1024
+                                                               (bits)
+     Triple DES (TDEA,                   NIST SP 800-67        64         168 (112         Disallowed for new
+     3DES)                                                                effective)       encryption by NIST
+                                                                                           after 2023; Sweet32
+     CAST-128, CAST-                     RFC 2144, RFC         64, 128    Up to 256        Legacy
+     Simon, Speck                        NSA, 2013             32 to      64 to 256        Lightweight; rejected
+                                                               128                         by ISO
+     SKINNY, GIFT                        Academic              64, 128    64 to 384        Lightweight;
+                                         lightweight                                       tweakable (SKINNY)
+                                         designs
+     KW, KWP (AES                   NIST SP 800-38F,      Key wrapping          Current
+     Key Wrap)                      RFC 3394, RFC
+                                    5649
+     FF1, FF3-1                     NIST SP 800-38G       Format-preserving     Current; FF3 withdrawn
+                                                          encryption
+     XEX, XE                        Rogaway               Tweakable             Basis of XTS and OCB
+                                                          construction
+                                                                    (bits)
+                                                                      (bits)
+     AEGIS-128L, AEGIS-256                      CAESAR final          128, 256          Current; very fast with AES
+                                                portfolio, IRTF                         hardware
+                                                CFRG
+     Encrypt-then-MAC (for                      RFC 7366              Varies            Generic composition; safe
+     Salsa20, XSalsa20                   eSTREAM portfolio                Current
+     Grain v1, Grain-                    eSTREAM portfolio, ISO/IEC       Lightweight
+     SNOW-V, SNOW-                       Proposed for 5G                  Under evaluation
+     A5/1, A5/2                          GSM                              Broken
+     RSA-OAEP (RSAES-                          RFC 8017 (PKCS    Integer             Current; 2048-bit
+     OAEP)                                     #1 v2.2)          factorization       minimum
+     HPKE (DHKEM with                         RFC 9180            Discrete log,           Current
+     X25519, X448, P-256, P-                                      hybrid capable
+     384, P-521)
+     MODP groups (Oakley groups 1,                    RFC 2409, RFC 3526               Groups below 2048 bits
+     2, 5, 14 to 18)                                                                   are legacy
+     MQV, ECMQV, HMQV                                    NIST SP 800-56A           Niche
+                                                         (ECMQV), Krawczyk
+                                                         (HMQV)
+     SecP256r1MLKEM768,                                  IETF TLS hybrid key       Deployed
+     SPAKE2, SPAKE2+                                     RFC 9382, RFC 9383        Password-authenticated
+                                                                                   key exchange
+     patterns (NN, XX, IK, and so on)                                              used by WireGuard and
+                                                                                   Signal
+     X3DH, PQXDH                                         Signal specifications     Asynchronous key
+                                                                                   agreement
+     Ed25519ph,                               RFC 8032          Elliptic-curve   Prehash and context
+     Ed25519ctx,                                                discrete log     variants
+     (BIP-340)                                                  discrete log
+     EC-Schnorr (EC-                          ISO/IEC 14888-3   Elliptic-curve   Current
+     SDSA, EC-FSDSA)                                            discrete log
+     EC-KCDSA, KCDSA                          Korean TTAS       Discrete log     Korean national standard
+                                              standards
+     (LSAG, CLSAG)                                               discrete log
+     (BBS, BBS+)                                                 assumptions          credentials
+                                                                                    size
+                                                                                    (bits)
+                                                                                    size
+                                                                                    (bits)
+     brainpoolP256r1,                         RFC 5639           Short              160 to     European,
+     P384r1, P512r1 (and                                         Weierstrass        512        German BSI
+     t1 twists, P160 to
+     P512)
+     (id-tc26 parameter                                          and twisted                   standard
+     sets)                                                       Edwards
+     K-163 to K-571, B-163                    Binary Koblitz     Over GF(2^m)       163 to     Deprecated in
+     BLS24, BLS48, KSS                        Pairing-friendly   Short              Larger     Research
+                                                                                   size
+                                                                                   (bits)
+     Pallas, Vesta (Pasta                     Cycle of curves    Short             255       Halo 2, Zcash
+     curves)                                                     Weierstrass                 Orchard
+     Curve41417, E-521,                       SafeCurves list    Edwards and       221 to    Niche
+     M-221, M-383, M-511                                         Montgomery        521
+     ML-KEM-512, ML-KEM-                       FIPS 203 (from    KEM       Module lattices   Standard
+     768, ML-KEM-1024                          CRYSTALS-Kyber)             (MLWE)
+     NTRU, NTRU-HRSS                          IEEE 1363.1          KEM         NTRU lattices     Not selected by NIST
+     sntrup761 (Streamlined                   OpenSSH hybrid       KEM         NTRU Prime        Deployed in
+     NTRU Prime)                              sntrup761x25519                  lattices          OpenSSH
+     X25519MLKEM768,                          TLS 1.3 hybrid       KEM         ML-KEM with       Standards Track, RFC
+     SecP256r1MLKEM768,                       groups                           X25519 or NIST    10024, August 2026;
+     ML-DSA-44, ML-DSA-65,                    FIPS 204 (from       Signature   Module lattices   Standard
+     SLH-DSA (SHA2 and                        FIPS 205 (from       Signature   Stateless hash-   Standard
+     SHAKE, 128/192/256, s                    SPHINCS+)                        based
+     and f sets)
+     LMS, HSS                                 RFC 8554, NIST SP    Signature   Stateful hash-    Standard; state must
+                                              800-208                          based             never repeat
+     XMSS, XMSS^MT                            RFC 8391, NIST SP    Signature   Stateful hash-    Standard; state must
+                                              800-208                          based             never repeat
+     candidates, round 3                      signatures process                   multivariate,      eight remain
+     (announced 2026-05-14):                                                       isogenies, MPC-
+     FAEST, MAYO, MQOM,                                                            in-the-head
+     QR-UOV, SDitH, SNOVA,
+     SQIsign, UOV (NIST)
+     (six)                                    2026-04)                                                signatures; for
+                                                                                                      firmware, software
+                                                                                                      and certificate
+                                                                                                      signing (NIST)
+  Transition dates: NIST IR 8547 (final 2026-10-27) deprecates RSA, ECDSA, DH and MQV at
+  every approved strength after 2030, EdDSA at 128 bits and up after 2030, and disallows all
+  or refuted, not standing: see Cryptanalysis results, 2026.
+                                                                   basis
+     KZG (Kate-Zaverucha-                     Polynomial           Pairings,         Used in Ethereum
+     Goldberg)                                commitment           trusted setup     EIP-4844
+     IPA (inner product                       Polynomial           Discrete log      Bulletproofs, Halo 2
+     argument)                                commitment
+     (Schnorr identification)                                                        by Fiat-Shamir
+     (TurboPLONK,                                                  universal setup
+     UltraPLONK,
+     HyperPlonk)
+     Marlin, Sonic                            zk-SNARK             Universal setup   Research and
+                                                                                     deployment
+     Halo, Halo 2                             zk-SNARK             IPA, no trusted   Zcash Orchard
+                                                                   setup
+                                                                    basis
+     Nova, SuperNova,                         Folding schemes       Discrete log        Incremental verifiable
+     Yao garbled circuits,                    Secure multi-party    Various             Two-party
+     BFV, BGV                                 Fully homomorphic     Ring-LWE            Exact integer
+                                              encryption                                arithmetic
+     TFHE, FHEW                               Fully homomorphic     LWE, torus          Fast bootstrapping,
+                                              encryption                                boolean gates
+     RSA accumulator,                         Cryptographic         Strong RSA,         Set membership
+     Git object model (blob, tree,            SHA-1, with a SHA-256    Content-addressed version
+     commit, tag)                             object format            history
+     BitTorrent infohash v1, v2               SHA-1 (v1), SHA-256      Swarm and piece verification
+                                              Merkle trees (v2)
+     (Rabin fingerprint, Buzhash,                                      boundaries
+     FastCDC)
+     restic, Borg, Kopia repositories         Content-addressed        Deduplicated encrypted
+                                              encrypted chunks         backups
+     (CRC32, CRC32C,                                                   a reliable content hash
+     CRC64NVME, SHA-1, SHA-256)
+     in-toto attestations, SLSA               Signed statements         Software supply-chain
+     Key Transparency (CONIKS,                Verifiable maps           Public auditing of key
+     Google KT, WhatsApp, Apple                                         directories
+     iMessage)
+     Hash_DRBG, HMAC_DRBG,                    NIST SP 800-90A Rev. 1       Current
+     /dev/urandom                             entropy pool
+     PKCS #1                                  RFC 8017                      RSA keys and schemes
+     PKCS #7 and CMS                          RFC 5652                      Signed and enveloped
+                                                                            data
+     PKCS #8                                  RFC 5958                         Private keys, optionally
+                                                                               encrypted
+     PKCS #10                                 RFC 2986                         Certificate signing
+                                                                               requests
+     PKCS #11                                 OASIS                            Hardware token and
+                                                                               HSM interface
+     PKCS #12                                 RFC 7292                         Key and certificate
+                                                                               bundles
+     JWS, JWE, JWK, JWA, JWT                  RFC 7515 to RFC 7519             JSON signing,
+                                                                               encryption, keys, tokens
+     minisign, signify                        Denis, OpenBSD                   Ed25519 file signatures
+                                                                value
+    SHA-256              2.16.840.1.101.3.4.2.1     (inside     (inside     sha2-256,        (inside TLS_AES_128_GCM_SHA256)
+                                                    ES256,      ES256)      0x12
+                                                    RS256,
+                                                    HS256)
+    SHA-384              2.16.840.1.101.3.4.2.2     (inside     (inside     sha2-384,        (inside TLS_AES_256_GCM_SHA384)
+                                                    ES384)      ES384)      0x20
+    SHA-512              2.16.840.1.101.3.4.2.3     (inside                 sha2-512, 0x13   rsa-sha2-512 (SSH)
+                                                    RS512)
+    SHA3-256             2.16.840.1.101.3.4.2.8                             sha3-256,
+                                                                            0x16
+    SHA3-512             2.16.840.1.101.3.4.2.10                            sha3-512, 0x14
+    SHAKE128,            2.16.840.1.101.3.4.2.11,                           shake-128
+    SHAKE256             .12                                                0x18, shake-
+                                                                            256 0x19
+    Keccak-256                                                              keccak-256,
+                                                                            0x1b
+                                                                   value
+    BLAKE3                                                                     blake3, 0x1e
+    Ed25519              1.3.101.112                EdDSA (crv     -8          ed25519-pub,   ed25519 0x0807 (TLS); ssh-ed25519
+                                                    Ed25519)       (EdDSA)     0xed
+    Ed448                1.3.101.113                EdDSA (crv     -8          ed448-pub,     ed448 0x0808 (TLS)
+                                                    Ed448)         (EdDSA)     0x1203
+    X25519               1.3.101.110                ECDH-ES                    x25519-pub,    x25519 0x001D (TLS); curve25519-
+                                                    (crv X25519)               0xec           sha256 (SSH)
+    X448                 1.3.101.111                ECDH-ES                                   x448 0x001E (TLS)
+                                                    (crv X448)
+    P-256 curve          1.2.840.10045.3.1.7        crv P-256      crv 1       p256-pub,      secp256r1 0x0017 (TLS); ecdsa-sha2-
+                                                                               0x1200         nistp256 (SSH)
+    P-384 curve          1.3.132.0.34               crv P-384      crv 2       p384-pub,      secp384r1 0x0018 (TLS)
+                                                                               0x1201
+    P-521 curve          1.3.132.0.35               crv P-521      crv 3       p521-pub,      secp521r1 0x0019 (TLS)
+                                                                               0x1202
+    secp256k1            1.3.132.0.10               ES256K         -47         secp256k1-
+    curve                                                          (ES256K)    pub, 0xe7
+    ECDSA with           1.2.840.10045.4.3.2        ES256          -7                         ecdsa_secp256r1_sha256 0x0403
+    SHA-256                                                                                   (TLS)
+    ECDSA with           1.2.840.10045.4.3.3        ES384          -35                        ecdsa_secp384r1_sha384 0x0503
+    SHA-384                                                                                   (TLS)
+    RSA (key)            1.2.840.113549.1.1.1                                  rsa-pub,
+                                                                               0x1205
+    RSASSA-PSS           1.2.840.113549.1.1.10      PS256,         -37, -38,                  rsa_pss_rsae_sha256 0x0804 (TLS)
+                                                    PS384, PS512   -39
+    RSASSA-              1.2.840.113549.1.1.11      RS256          -257                       rsa-sha2-256 (SSH)
+    PKCS1-v1_5
+    with SHA-256
+    AES-128-GCM          2.16.840.1.101.3.4.1.6     A128GCM        1                          TLS_AES_128_GCM_SHA256 0x1301
+    AES-256-GCM          2.16.840.1.101.3.4.1.46    A256GCM        3                          TLS_AES_256_GCM_SHA384 0x1302;
+                                                                                              aes256-gcm@openssh.com
+    ChaCha20-                                       C20P (draft)   24                         TLS_CHACHA20_POLY1305_SHA256
+    Poly1305                                                                                  0x1303; chacha20-
+                                                                                              poly1305@openssh.com
+    HMAC-SHA-            1.2.840.113549.2.9         HS256          5
+    256
+    ML-KEM-512,          2.16.840.1.101.3.4.4.1,                                              X25519MLKEM768 0x11EC (TLS
+    -768, -1024          .2, .3                                                               hybrid); mlkem768x25519-sha256 (SSH
+                                                                                              hybrid)
+    ML-DSA-44,           2.16.840.1.101.3.4.3.17,
+    -65, -87             .18, .19
+                                                               value
+    SLH-DSA              2.16.840.1.101.3.4.3.20
+    parameter            to .31
+    sets
+    sntrup761 with                                                                     sntrup761x25519-sha512 (SSH hybrid)
+    X25519
+                                                                              covered
+     HACL*                        F* (Low*),          Memory safety,          ChaCha20,               Firefox (NSS),
+                                  extracted to        functional              Poly1305,               Python hashlib,
+                                  C                   correctness,            Curve25519,             Linux kernel
+                                                      secret-                 Ed25519, P-256,         Curve25519,
+                                                      independent             SHA-2, SHA-3,           Tezos
+                                                      timing                  BLAKE2, HMAC,
+                                                                              HKDF
+                                                                      covered
+     CryptoVerif,                 Protocol        Protocol security   TLS 1.3, Signal,   Protocol
+     ProVerif,                    provers         properties          WireGuard, 5G      analysis
+     Hash-to-curve                            RFC 9380              Map arbitrary input to an elliptic-
+                                                                    curve point without revealing a
+                                                                    discrete log
+     ECVRF (verifiable random                 RFC 9381              Publicly verifiable pseudorandom
+     function)                                                      output from a private key
+     OPRF, VOPRF, POPRF                       RFC 9497              Oblivious pseudorandom
+                                                                    functions; used by OPAQUE and
+                                                                    Privacy Pass
+     Privacy Pass                             RFC 9576, RFC 9577,   Anonymous authorization tokens
+                                              RFC 9578
+     Threshold ECDSA (GG18, GG20,             Academic protocols    Split ECDSA signing across
+     CGGMP21)                                                       parties
+     Identity-based encryption                RFC 5091              Public key derived from an
+     (Boneh-Franklin, Boneh-Boyen)                                  identity string
+     Attribute-based encryption               Academic, ETSI TS     Decryption policy over attributes
+     (CP-ABE, KP-ABE)                         103 532
+     Proxy re-encryption (AFGH and            Academic              Re-target ciphertexts without
+     successors)                                                    decrypting
+     Functional encryption                    Academic              Decrypt only a function of the
+                                                                    plaintext
+     Private information retrieval            Academic              Query a database without
+     (SimplePIR, Spiral)                                            revealing the query
+     Searchable symmetric                     Academic              Keyword search over encrypted
+     encryption                                                     data
+     Verifiable delay functions               Academic              Provably sequential computation
+     (Wesolowski, Pietrzak)
+     Signcryption                             ISO/IEC 29150         Combined signing and
+                                                                    encryption
+     KEM combiners (X-Wing and                         IRTF CFRG drafts          Hybrid classical and post-
+     others)                                                                     quantum KEMs
+                                or                                key      ciphertext        secret
+                                category
+    X25519                      128 bits      32                  32       32 (peer public   32       RFC 7748
+                                                                           value)
+    X448                        192 bits      56                  56       56 (peer public   56       RFC 7748
+                                                                           value)
+    Ed25519                     128 bits      32                  32       64                —        RFC 8032
+    Ed448                       192 bits      57                  57       114               —        RFC 8032
+    ECDSA P-256                 128 bits      33 compressed, 65   32       r and s, 32       —        SEC 1 v2, RFC
+                                              uncompressed                 each; DER                  5480
+                                              (0x04 prefix)                encoding
+                                                                           longer
+    Schnorr BIP-340             128 bits      32 (x-only)         32       64                —        BIP-340
+    (secp256k1)
+    BLS12-381,                  —             48                  —        96                —        draft-irtf-
+    minimal-public-                                                                                   cfrg-bls-
+    key variant                                                                                       signature-07
+    BLS12-381,                  —             96                  —        48                —        draft-irtf-
+    minimal-                                                                                          cfrg-bls-
+    signature                                                                                         signature-07
+    variant
+    RSA-2048                    112 bits      256 (modulus)       —        256               —        SP 800-57 Pt 1
+                                                                                                      Rev. 5
+                                or                              key      ciphertext     secret
+                                category
+    RSA-3072                    128 bits      384 (modulus)     —        384            —        SP 800-57 Pt 1
+                                                                                                 Rev. 5
+    RSA-7680                    192 bits      960 (modulus)     —        960            —        SP 800-57 Pt 1
+                                                                                                 Rev. 5
+    RSA-15360                   256 bits      1,920 (modulus)   —        1,920          —        SP 800-57 Pt 1
+                                                                                                 Rev. 5
+    ML-KEM-512                  1             800               1,632    768            32       FIPS 203,
+                                                                                                 Table 3
+    ML-KEM-768                  3             1,184             2,400    1,088          32       FIPS 203,
+                                                                                                 Table 3
+    ML-KEM-1024                 5             1,568             3,168    1,568          32       FIPS 203,
+                                                                                                 Table 3
+    ML-DSA-44                   2             1,312             2,560    2,420          —        FIPS 204,
+                                                                                                 Table 2
+    ML-DSA-65                   3             1,952             4,032    3,309          —        FIPS 204,
+                                                                                                 Table 2
+    ML-DSA-87                   5             2,592             4,896    4,627          —        FIPS 204,
+                                                                                                 Table 2
+    SLH-DSA-128s                1             32                —        7,856          —        FIPS 205,
+    (SHA2 or                                                                                     Table 2
+    SHAKE)
+    SLH-DSA-128f                1             32                —        17,088         —        FIPS 205,
+                                                                                                 Table 2
+    SLH-DSA-192s                3             48                —        16,224         —        FIPS 205,
+                                                                                                 Table 2
+    SLH-DSA-192f                3             48                —        35,664         —        FIPS 205,
+                                                                                                 Table 2
+    SLH-DSA-256s                5             64                —        29,792         —        FIPS 205,
+                                                                                                 Table 2
+    SLH-DSA-256f                5             64                —        49,856         —        FIPS 205,
+                                                                                                 Table 2
+    FN-DSA-512                  1             897               —        666            —        Falcon
+    (Falcon-512)
+    FN-DSA-1024                 5             1,793             —        1,280          —        Falcon
+    (Falcon-1024)
+                                or                                     key          ciphertext     secret
+                                category
+    HQC-1                       1              2,241                   32           4,433          32         HQC
+    HQC-3                       3              4,514                   32           8,978          32         HQC
+    HQC-5                       5              7,237                   32           14,421         32         HQC
+    Classic                     —              261,120                 6,492        96             32         Classic
+    McEliece                                                                                                  McEliece
+    348864
+    Classic                     —              1,044,992               13,932       208            32         Classic
+    McEliece                                                                                                  McEliece
+    6688128
+    Classic                     —              1,047,319               13,948       194            32         Classic
+    McEliece                                                                                                  McEliece
+    6960119
+    Classic                     —              1,357,824               14,120       208            32         Classic
+    McEliece                                                                                                  McEliece
+    8192128
+     SHA-1, signature                         Disallowed, except       First collision         SP 800-131A Rev.
+     SHA-1, signature                         Legacy use               As above                SP 800-131A Rev.
+     SHA-1, non-signature                     Acceptable under         Announced 2022-         NIST news
+     uses (HMAC, KDFs)                        Rev. 2; NIST plans to    12-15
+                                              phase out all SHA-1
+                                              by 2030-12-31 and
+                                              remove it in FIPS 180-
+                                              5
+     RSA modulus < 2048                       Generation               Below 112-bit          SP 800-131A Rev.
+     DSA outside (2048,                       Generation               Below 112-bit          SP 800-131A Rev.
+     224), (2048, 256),                       disallowed;              security               2
+     (3072, 256)                              verification legacy
+                                              use for 512 ≤ L < 2048
+                                              or 160 ≤ N < 224
+     ECDSA with order n <                     Generation               Below 112-bit          SP 800-131A Rev.
+     HMAC keys < 112 bits                     Generation               Below 112-bit          SP 800-131A Rev.
+                                              disallowed;              security               2
+                                              verification legacy
+                                              use
+     RSA, ECDSA, DH, MQV                      Deprecated after         Quantum-               IR 8547, PDF
+     at ≥ 112 bits; EdDSA at                  2030; disallowed         vulnerable
+     ≥ 128 bits                               after 2035 (NIST IR
+                                              8547, final 2026-10-
+                                              27)
+     TLS 1.0, TLS 1.1, DTLS                   Historic (IETF BCP       SHA-1 handshake        RFC 8996
+     ECB mode; SHA-1 and                      Proposed for             Draft only; the page   Rev. 3 ipd
+     functions; 112-bit                       131A Rev. 3 initial
+  The IR 8547 dates were read from the PDF; its RSA key-establishment row did not extract
+  cleanly, so that entry rests on the report's general statement for quantum-vulnerable key
+  establishment.
+     (PIV)                      credentials: identity
+                                proofing, smart-card
+                                credentials, issuer
+                                accreditation
+                        status
+   Framework      11 (Perrin)                  hashes SHA256, SHA512, BLAKE2s, BLAKE2b            built from tokens e, s,
+                                                                                                  ee, es, se, ss, psk; 12
+                                                                                                  interactive, 3 one-
+                                                                                                  way, 23 deferred
+                                                                                                  patterns
+                                        status                          contains
+                                        Standard,                       SignedData
+                                        August 2001;                    token; TSTInfo
+                                        updated by                      holds
+                                        RFC 5816                        messageImprint
+                                        (ESSCertIDv2)                   (hash of the
+                                                                        data), genTime
+                                                                        (UTC),
+                                                                        serialNumber,
+                                                                        policy, optional
+                                                                        accuracy and
+                                                                        nonce. The
+                                                                        client sends
+                                                                        only the hash
+                                        status                          contains
+     Sigstore (Cosign,                  Open-source     Fulcio CA       Ephemeral key       Sigstore
+     Fulcio, Rekor)                     project         and Sigstore    pair, short-lived
+                                                        root of trust   certificate
+                                                                        bound to an
+                                                                        OIDC identity,
+                                                                        entry in the
+                                                                        Rekor append-
+                                                                        only log;
+                                                                        verification
+                                                                        checks
+                                                                        signature,
+                                                                        identity, chain
+                                                                        and Rekor
+                                                                        inclusion
+                                        status                                            contains

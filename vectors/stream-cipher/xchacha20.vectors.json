@@ -1,0 +1,89 @@
+{
+ "primitive": "xchacha20",
+ "slug": "xchacha20",
+ "category": "stream-cipher",
+ "module": "repo/primitives/08-stream-cipher/002-xchacha20.js",
+ "ground_truth": {
+  "standard": "draft-irtf-cfrg-xchacha \u00a72.3",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-libsodium-keystream-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "AEAD keystream over zeros, counter starting at 1"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000000000000000000000000000",
+    "counter": 1,
+    "data_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": ""
+   }
+  },
+  {
+   "id": "adv-libsodium-keystream-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "AEAD keystream over zeros, counter starting at 1"
+   },
+   "input": {
+    "key_hex": "0707070707070707070707070707070707070707070707070707070707070707",
+    "nonce_hex": "090909090909090909090909090909090909090909090909",
+    "counter": 1,
+    "data_hex": "000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "be72e28a7caa7962f412083c687307"
+   }
+  },
+  {
+   "id": "adv-libsodium-keystream-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (libsodium via PyNaCl)",
+    "citation": "AEAD keystream over zeros, counter starting at 1"
+   },
+   "input": {
+    "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "nonce_hex": "000102030405060708090a0b0c0d0e0f1011121314151617",
+    "counter": 1,
+    "data_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "9ec20f7f90d28dae334426cecb52a8e84b4728a5fdd61deb7f1a3fb63dadf5595e06b6e441670964d595ae59cf21536271bae2594774fb19079b933d8fe744f4b220ffb3089964852c5f26c15b6509a259001c9ab3053d9956903d77b111734c6e04754c171070cbe50d3dd733015d5c303fcffbe65b7b64c9715e2f6789d9e912a5624dcbb74bda8298375306b1fd83f64469800a942f01a6b20d7a89e7cfe020b18c12ac1dc3f59779584354a18519d4aae8ff538d5f370fd370ae0d3d51d2fa6195adfd1b1de2"
+   }
+  },
+  {
+   "id": "host-12-byte-nonce",
+   "class": "hostile",
+   "source": {
+    "document": "XChaCha20 definition",
+    "citation": "12-byte nonce must be rejected: this is not ChaCha20"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000",
+    "counter": 0,
+    "data_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ],
+ "oracle_note": "Stream expectations are derived from libsodium AEAD keystreams, not from a standalone XChaCha20 stream API."
+}

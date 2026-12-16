@@ -1,0 +1,110 @@
+{
+ "primitive": "aes-256-rijndael",
+ "slug": "aes-256-rijndael",
+ "category": "block-cipher",
+ "module": "repo/primitives/05-block-cipher/001-aes-256-rijndael.js",
+ "ground_truth": {
+  "standard": "FIPS 197",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 3
+ },
+ "vectors": [
+  {
+   "id": "gt-fips197-c3",
+   "source": {
+    "document": "FIPS 197",
+    "citation": "Appendix C.3, AES-256 example"
+   },
+   "input": {
+    "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "block_hex": "00112233445566778899aabbccddeeff"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "8ea2b7ca516745bfeafc49904b496089"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+    "block_hex": "11111111111111111111111111111111"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "3a3151967d6444cf160048e22601d1b5"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "block_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "dc95c078a2408989ad48a21492842087"
+   }
+  },
+  {
+   "id": "host-short-key",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "00000000000000000000000000000000",
+    "block_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-long-block",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "block_hex": "0000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-nonhex",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "zz",
+    "block_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

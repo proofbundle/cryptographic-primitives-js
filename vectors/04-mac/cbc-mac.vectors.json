@@ -1,0 +1,64 @@
+{
+ "primitive": "cbc-mac",
+ "slug": "cbc-mac",
+ "category": "04-mac",
+ "module": "repo/primitives/04-mac/005-cbc-mac.js",
+ "ground_truth": {
+  "standard": "CBC-MAC (ISO 9797-1 MAC algorithm 1)",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 2,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "CBC with zero IV, last block taken as the MAC"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "6bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e51"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "b148c17f309ee692287ae57cf12add49"
+   }
+  },
+  {
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "CBC with zero IV, last block taken as the MAC"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "00112233445566778899aabbccddeeff"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "8df4e9aac5c7573a27d8d055d6e4d64b"
+   }
+  },
+  {
+   "id": "host-partial-block",
+   "class": "hostile",
+   "source": {
+    "document": "fixed-length rule",
+    "citation": "non-block-aligned input must throw, not silently pad"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "0000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+section	name	standard	bits	page	status
+Hash functions	SHA-224	SHA-2, FIPS 180-4	224	0	Current
+Hash functions	SHA-256	SHA-2, FIPS 180-4	256	0	Current; no collision for
+Hash functions	SHA-384	SHA-2, FIPS 180-4	384	0	Current
+Hash functions	SHA-512	SHA-2, FIPS 180-4	512	0	Current; reduced-step
+Hash functions	SHA-512/224	SHA-2, FIPS 180-4	224	0	Current; truncated SHA-
+Hash functions	SHA-512/256	SHA-2, FIPS 180-4	256	0	Current; immune to
+Hash functions	SHA3-224	SHA-3 (Keccak), FIPS 202	224	0	Current
+Hash functions	SHA3-256	SHA-3 (Keccak), FIPS 202	256	1	Current
+Hash functions	SHA3-384	SHA-3 (Keccak), FIPS 202	384	1	Current
+Hash functions	SHA3-512	SHA-3 (Keccak), FIPS 202	512	1	Current
+Hash functions	Keccak-256	Pre-standard Keccak padding	256	1	Current in Ethereum;
+Hash functions	BLAKE2b	RFC 7693	8 to 512	1	Current
+Hash functions	BLAKE2s	RFC 7693	8 to 256	1	Current
+Hash functions	BLAKE2sp			1	
+Hash functions	BLAKE3	BLAKE3 specification	256 default, extendable	1	Current; Merkle-tree
+Hash functions	BLAKE	SHA-3 finalist	224 to 512	1	Superseded by BLAKE2
+Hash functions	Grøstl	SHA-3 finalist	224 to 512	1	Unbroken; not
+Hash functions	JH	SHA-3 finalist	224 to 512	1	Unbroken; not
+Hash functions	Whirlpool	ISO/IEC 10118-3	512	1	Unbroken; rarely used
+Hash functions	Streebog	GOST R 34.11-2012	256, 512	1	Russian national
+Hash functions	SM3	GB/T 32905	256	1	Chinese national
+Hash functions	RIPEMD-160	RIPEMD family	160	1	No practical collision;
+Hash functions	RIPEMD-320			2	
+Hash functions	Tiger	Anderson and Biham	192	2	Legacy
+Hash functions	SHA-1	FIPS 180 (withdrawn for signatures)	160	2	Broken: SHAttered
+Hash functions	SHA-0	Original FIPS 180	160	2	Broken
+Hash functions	MD5	RFC 1321	128	2	Broken: collisions 2004;
+Hash functions	MD4	RFC 1320	128	2	Broken
+Hash functions	MD2	RFC 1319	128	2	Broken
+Hash functions	Poseidon2	oriented		2	circuits
+Hash functions	Prime	oriented		2	circuits
+Hash functions	MiMC	Arithmetization- oriented	Field elements	2	Used in zero-knowledge
+Hash functions	Pedersen hash	Elliptic-curve based	Group element	2	Used in zero-knowledge
+Extendable-output and customizable hash functions	SHAKE128	FIPS 202		2	Any output length
+Extendable-output and customizable hash functions	SHAKE256	FIPS 202		3	Any output length; longer
+Extendable-output and customizable hash functions	TupleHash256	185		3	tuples of strings
+Extendable-output and customizable hash functions	ParallelHash256	185		3	inputs
+Extendable-output and customizable hash functions	TurboSHAKE256	IRTF CFRG		3	
+Extendable-output and customizable hash functions	BLAKE2X	BLAKE2 extension		3	Extendable BLAKE2
+Extendable-output and customizable hash functions	BLAKE3 XOF mode	BLAKE3		3	Any output length
+Password hashing and key derivation	Argon2id	RFC 9106		3	Current; recommended
+Password hashing and key derivation	scrypt	RFC 7914		4	Current
+Password hashing and key derivation	bcrypt	Provos and Mazières, 1999		4	Current; 72-byte input
+Password hashing and key derivation	yescrypt	Openwall		4	Current; default in
+Password hashing and key derivation	PBKDF2	RFC 8018, NIST SP 800-132		4	Current only with high
+Password hashing and key derivation	Balloon hashing	Boneh, Corrigan- Gibbs, Schechter		4	Research and niche use
+Password hashing and key derivation	HKDF	RFC 5869		4	Current
+Password hashing and key derivation	feedback and double-pipeline modes			4	
+Password hashing and key derivation	One-step and two-step KDF	NIST SP 800-56C		4	Current
+Password hashing and key derivation	ANSI X9.63 KDF	ANSI X9.63		4	Legacy
+Password hashing and key derivation	HKDF-Expand-Label	8446		4	
+Message authentication codes and keyed functions	CMAC (AES-CMAC)	NIST SP 800- 38B, RFC 4493		5	Current
+Message authentication codes and keyed functions	GMAC	NIST SP 800-38D		5	Current; nonce
+Message authentication codes and keyed functions	Poly1305	RFC 8439		5	Current; one key per
+Message authentication codes and keyed functions	BLAKE3 keyed mode	BLAKE3		5	
+Message authentication codes and keyed functions	CBC-MAC	ISO/IEC 9797-1		5	Insecure for
+Message authentication codes and keyed functions	PMAC	Black and Rogaway		5	Niche
+Message authentication codes and keyed functions	Chaskey	Mouha et al.		5	Niche
+Block ciphers	AES-256 (Rijndael)			6	
+Block ciphers	Camellia	RFC 3713, ISO/IEC 18033-3		6	Current
+Block ciphers	ARIA	RFC 5794, Korean KS X 1213		6	Current
+Block ciphers	SEED	RFC 4269, Korean standard		6	Current in Korea
+Block ciphers	LEA	Korean standard, ISO/IEC 29192-2		6	Current in Korea
+Block ciphers	SM4	GB/T 32907		6	Chinese national
+Block ciphers	Kuznyechik	GOST R 34.12-2015		6	Russian national
+Block ciphers	Magma	GOST 28147-89, GOST R 34.12-2015		6	Legacy
+Block ciphers	Kalyna	DSTU 7624:2014		6	Ukrainian national
+Block ciphers	Serpent	AES finalist		6	Unbroken
+Block ciphers	Twofish	AES finalist		6	Unbroken
+Block ciphers	MARS	AES finalist		6	Unbroken; unused
+Block ciphers	RC6	AES finalist		6	Unbroken; unused
+Block ciphers	DES	FIPS 46 (withdrawn)		7	Broken by key length
+Block ciphers	Blowfish	Schneier, 1993		7	Legacy; 64-bit block
+Block ciphers	IDEA	Lai and Massey		7	Legacy
+Block ciphers	256	2612		7	
+Block ciphers	RC2	RFC 2268		7	Legacy
+Block ciphers	RC5	Rivest, 1994		7	Legacy
+Block ciphers	Skipjack	NSA, declassified 1998		7	Legacy
+Block ciphers	PRESENT	ISO/IEC 29192-2		7	Lightweight
+Modes of operation	ECB	NIST SP 800-38A		7	Insecure for more than one
+Modes of operation	CBC	NIST SP 800-38A		7	Needs unpredictable IV;
+Modes of operation	CFB	NIST SP 800-38A		8	Self-synchronizing stream
+Modes of operation	OFB	NIST SP 800-38A		8	Keystream mode
+Modes of operation	CTR	NIST SP 800-38A		8	Keystream mode; nonce
+Modes of operation	XTS-AES	NIST SP 800-38E, IEEE 1619		8	Disk and sector encryption
+Modes of operation	Adiantum	Google, 2018		8	Disk encryption without
+Modes of operation	HCTR2	Google, 2021		8	Length-preserving
+Authenticated encryption (AEAD)	AES-GCM	NIST SP 800-38D		8	Current; nonce reuse leaks
+Authenticated encryption (AEAD)	AES-CCM	NIST SP 800-38C, RFC 3610		8	Current
+Authenticated encryption (AEAD)	ChaCha20-Poly1305	RFC 8439		8	Current
+Authenticated encryption (AEAD)	XChaCha20-Poly1305	IRTF CFRG draft, libsodium		8	Current; random nonces
+Authenticated encryption (AEAD)	AES-GCM-SIV	RFC 8452		9	Current; nonce-misuse
+Authenticated encryption (AEAD)	AES-SIV	RFC 5297		9	Current; deterministic
+Authenticated encryption (AEAD)	AES-OCB (OCB3)	RFC 7253		9	Current
+Authenticated encryption (AEAD)	AES-EAX	Bellare, Rogaway, Wagner		9	Current
+Authenticated encryption (AEAD)	Ascon-AEAD128	NIST SP 800-232		9	Current lightweight
+Authenticated encryption (AEAD)	Deoxys-II	CAESAR final portfolio		9	Current
+Authenticated encryption (AEAD)	COLM	CAESAR final portfolio		9	Niche
+Authenticated encryption (AEAD)	ACORN	CAESAR final portfolio		9	Niche
+Authenticated encryption (AEAD)	MORUS	CAESAR finalist		9	Weaknesses found
+Authenticated encryption (AEAD)	example AES-CBC with HMAC-SHA-256)			9	order
+Stream ciphers	ChaCha20			9	Current
+Stream ciphers	XChaCha20			9	Current
+Stream ciphers	HC-128			10	Unbroken
+Stream ciphers	Rabbit			10	Unbroken
+Stream ciphers	SOSEMANUK			10	Unbroken
+Stream ciphers	Trivium			10	Lightweight
+Stream ciphers	128a			10	
+Stream ciphers	MICKEY 2.0			10	Lightweight
+Stream ciphers	SNOW 3G			10	Mobile networks
+Stream ciphers	Vi			10	
+Stream ciphers	ZUC			10	Mobile networks
+Stream ciphers	RC4 (ARC4)			10	Broken; prohibited in TLS by RFC
+Stream ciphers	E0			10	Weak
+Stream ciphers	Spritz			10	Niche
+Public-key encryption and key encapsulation (classical)	RSAES-PKCS1-v1_5	RFC 8017		10	Legacy;
+Public-key encryption and key encapsulation (classical)	RSA-KEM	RFC 5990, ISO/IEC 18033-2		11	Current, rarely used
+Public-key encryption and key encapsulation (classical)	ECIES	SEC 1, ISO/IEC 18033-2, IEEE 1363a		11	Current
+Public-key encryption and key encapsulation (classical)	ElGamal encryption	ElGamal, 1985		11	Niche; malleable
+Public-key encryption and key encapsulation (classical)	Paillier	Paillier, 1999		11	Additively
+Public-key encryption and key encapsulation (classical)	Rabin	Rabin, 1979		11	Niche
+Public-key encryption and key encapsulation (classical)	Cramer-Shoup	Cramer and Shoup, 1998		11	CCA-secure; niche
+Public-key encryption and key encapsulation (classical)	Goldwasser-Micali	1982		11	Historical, probabilistic
+Key exchange and key agreement	Finite-field Diffie-Hellman (FFDHE groups ffdhe2048 to ffdhe8192)	RFC 7919, NIST SP 800-56A		11	Current
+Key exchange and key agreement	ECDH (ECC CDH)	NIST SP 800-56A, SEC 1		11	Current
+Key exchange and key agreement	X25519	RFC 7748		11	Current
+Key exchange and key agreement	X448	RFC 7748		11	Current
+Key exchange and key agreement	X25519MLKEM768 (hybrid)	IETF TLS hybrid key exchange		12	Deployed in browsers and
+Key exchange and key agreement	SecP384r1MLKEM1024 (hybrid)	exchange		12	
+Key exchange and key agreement	OPAQUE	RFC 9807		12	Augmented PAKE
+Key exchange and key agreement	CPace	IRTF CFRG		12	Balanced PAKE
+Key exchange and key agreement	SRP-6a	RFC 2945, RFC 5054		12	Legacy PAKE
+Key exchange and key agreement	J-PAKE	RFC 8236		12	PAKE
+Key exchange and key agreement	Noise Protocol Framework	noiseprotocol.org		12	Handshake framework,
+Key exchange and key agreement	Double Ratchet	Signal specification		12	Forward-secret
+Key exchange and key agreement	MLS (TreeKEM)	RFC 9420		12	Group key agreement
+Digital signatures (classical)	Ed25519	RFC 8032, FIPS 186-5		12	Current; deterministic
+Digital signatures (classical)	Ed448	RFC 8032, FIPS 186-5		12	Current
+Digital signatures (classical)	Ed448ph			13	
+Digital signatures (classical)	ECDSA	FIPS 186-5, SEC 1, ANSI X9.62		13	Current; nonce reuse leaks
+Digital signatures (classical)	Deterministic	RFC 6979		13	Current
+Digital signatures (classical)	ECDSA			13	
+Digital signatures (classical)	RSASSA-PSS	RFC 8017, FIPS 186-5		13	Current
+Digital signatures (classical)	RSASSA-PKCS1-v1_5	RFC 8017		13	Current in practice; no
+Digital signatures (classical)	DSA	FIPS 186-4		13	Removed for new
+Digital signatures (classical)	Schnorr signatures	Bitcoin BIP-340		13	Current on secp256k1
+Digital signatures (classical)	BLS signatures	IRTF CFRG draft		13	Aggregatable; used in
+Digital signatures (classical)	SM2 signature	GB/T 32918		13	Chinese national standard
+Digital signatures (classical)	GOST R 34.10-2012	Russian standard		13	Russian national standard
+Digital signatures (classical)	FROST threshold	RFC 9591		13	Threshold signing
+Digital signatures (classical)	Schnorr			13	
+Digital signatures (classical)	MuSig2	BIP-327		13	Multi-signature
+Digital signatures (classical)	RSA blind signatures (RSABSSA)	RFC 9474		13	Privacy Pass and similar
+Digital signatures (classical)	Ring signatures	Monero		14	Signer anonymity
+Digital signatures (classical)	Group signatures	IRTF CFRG draft		14	Selective disclosure
+Elliptic curves	P-256			14	
+Elliptic curves	P-384			14	
+Elliptic curves	P-521			14	
+Elliptic curves	P-224			14	
+Elliptic curves	P-192			14	
+Elliptic curves	secp256k1			14	
+Elliptic curves	Curve25519			14	
+Elliptic curves	edwards25519			14	
+Elliptic curves	Curve448			14	
+Elliptic curves	edwards448			14	
+Elliptic curves	Ristretto255			15	
+Elliptic curves	Decaf448			15	
+Elliptic curves	FRP256v1			15	
+Elliptic curves	SM2 curve			15	
+Elliptic curves	GOST R 34.10 curves			15	
+Elliptic curves	to B-571			15	
+Elliptic curves	BLS12-381			15	
+Elliptic curves	BLS12-377			15	
+Elliptic curves	BN254			15	
+Elliptic curves	curves			15	
+Elliptic curves	Jubjub			16	
+Elliptic curves	Baby Jubjub			16	
+Elliptic curves	Bandersnatch			16	
+Elliptic curves	secp256k1 /			16	
+Elliptic curves	secq256k1			16	
+Elliptic curves	Fourℚ (FourQ)			16	
+Elliptic curves	SIKE and SIDH			16	
+Elliptic curves	curves			16	
+Elliptic curves	CSIDH curves			16	
+Post-quantum algorithms	HQC	NIST selection, 2025		17	Selected March 11,
+Post-quantum algorithms	Classic McEliece	ISO/IEC consideration		17	Very large public
+Post-quantum algorithms	BIKE	NIST round 4		17	Not selected
+Post-quantum algorithms	FrodoKEM	ISO/IEC consideration, BSI recommended		17	Conservative
+Post-quantum algorithms	mlkem768x25519	OpenSSH hybrid		17	Specified in RFC
+Post-quantum algorithms	SecP384r1MLKEM1024			17	X25519MLKEM768
+Post-quantum algorithms	ML-DSA-87	CRYSTALS- Dilithium)		17	
+Post-quantum algorithms	FN-DSA	Draft FIPS 206 (from Falcon)		17	Draft; NIST submitted
+Post-quantum algorithms	Additional signature	NIST additional		18	Under evaluation;
+Post-quantum algorithms	HAWK	NIST additional signatures, round 3		18	Withdrawn by its
+Post-quantum algorithms	SLH-DSA limited-signature parameter sets	Draft SP 800-230		18	Draft; each key
+Post-quantum algorithms	Rainbow	NIST round 3		18	Broken, 2022
+Post-quantum algorithms	SIKE	NIST round 4		18	Broken, 2022
+Post-quantum algorithms	them after 2035. Claimed quantum breaks o	f the lattice schemes in		18	
+Commitments, zero-knowledge proofs and computation on	Hash commitment			19	Simplest binding
+Commitments, zero-knowledge proofs and computation on	Pedersen commitment			19	Perfectly hiding,
+Commitments, zero-knowledge proofs and computation on	FRI			19	Basis of STARKs
+Commitments, zero-knowledge proofs and computation on	Sigma protocols			19	Made non-interactive
+Commitments, zero-knowledge proofs and computation on	Fiat-Shamir transform			19	Interactive to non-
+Commitments, zero-knowledge proofs and computation on	Groth16			19	Smallest proofs
+Commitments, zero-knowledge proofs and computation on	PLONK and variants			19	Widely deployed
+Commitments, zero-knowledge proofs and computation on	STARK			19	Transparent; plausibly
+Commitments, zero-knowledge proofs and computation on	Bulletproofs			20	No trusted setup;
+Commitments, zero-knowledge proofs and computation on	HyperNova			20	computation
+Commitments, zero-knowledge proofs and computation on	Spartan			20	Transparent
+Commitments, zero-knowledge proofs and computation on	Shamir secret sharing			20	Threshold
+Commitments, zero-knowledge proofs and computation on	oblivious transfer			20	computation
+Commitments, zero-knowledge proofs and computation on	CKKS			20	Approximate
+Commitments, zero-knowledge proofs and computation on	bilinear accumulator			20	proofs
+Content addressing, object storage and integrity structures	Merkle tree			20	
+Content addressing, object storage and integrity structures	Certificate Transparency log			20	
+Content addressing, object storage and integrity structures	tree			20	
+Content addressing, object storage and integrity structures	Merkle Mountain Range			20	
+Content addressing, object storage and integrity structures	Sparse Merkle tree			21	
+Content addressing, object storage and integrity structures	Merkle-Patricia trie			21	
+Content addressing, object storage and integrity structures	Verkle tree			21	
+Content addressing, object storage and integrity structures	Hash chain			21	
+Content addressing, object storage and integrity structures	IPFS CID v0 and v1			21	
+Content addressing, object storage and integrity structures	Multihash			21	
+Content addressing, object storage and integrity structures	IPLD			21	
+Content addressing, object storage and integrity structures	OCI and Docker content			21	
+Content addressing, object storage and integrity structures	digests			21	
+Content addressing, object storage and integrity structures	Bao			21	
+Content addressing, object storage and integrity structures	Content-defined chunking			21	
+Content addressing, object storage and integrity structures	Amazon S3 checksums			21	
+Content addressing, object storage and integrity structures	Sigstore Rekor			22	
+Content addressing, object storage and integrity structures	provenance			22	
+Content addressing, object storage and integrity structures	OpenTimestamps			22	
+Content addressing, object storage and integrity structures	RFC 3161 Time-Stamp Protocol			22	
+Content addressing, object storage and integrity structures	Roughtime			22	
+Random number generation	CTR_DRBG			23	
+Random number generation	Entropy source requirements	NIST SP 800-90B		23	Current
+Random number generation	RBG constructions	NIST SP 800-90C		23	Current
+Random number generation	Dual_EC_DRBG	Former SP 800-90A		23	Withdrawn 2014;
+Random number generation	Fortuna	Ferguson and Schneier		23	Current design
+Random number generation	Yarrow	Kelsey, Schneier, Ferguson		23	Legacy
+Random number generation	Linux getrandom and	ChaCha20 output, BLAKE2s		23	Current
+Random number generation	arc4random	ChaCha20 on modern BSDs and macOS		23	Current despite the RC4
+Random number generation	Windows BCryptGenRandom	CTR_DRBG with AES		23	Current
+Encodings, key formats and message containers	ASN.1 DER and BER	ITU-T X.680, X.690		23	
+Encodings, key formats and message containers	PEM	RFC 7468		23	
+Encodings, key formats and message containers	X.509 certificates and CRLs	RFC 5280		23	
+Encodings, key formats and message containers	COSE	RFC 9052, RFC 9053		24	
+Encodings, key formats and message containers	CBOR	RFC 8949		24	
+Encodings, key formats and message containers	JSON Canonicalization	RFC 8785		24	
+Encodings, key formats and message containers	Scheme (JCS)			24	
+Encodings, key formats and message containers	OpenPGP	RFC 9580		24	
+Encodings, key formats and message containers	SSH public key and OpenSSH	RFC 4253, RFC 4716,		24	
+Encodings, key formats and message containers	private key formats	OpenSSH PROTOCOL.key		24	
+Encodings, key formats and message containers	age	age-encryption.org v1		24	
+Encodings, key formats and message containers	PASETO	Paragon Initiative		24	
+Formally verified implementations	EverCrypt			27	
+Formally verified implementations	Vale			27	
+Formally verified implementations	Fiat-Crypto			27	
+Formally verified implementations	Jasmin and			28	
+Formally verified implementations	libjade			28	
+Formally verified implementations	libcrux			28	
+Formally verified implementations	s2n-bignum			28	
+Formally verified implementations	AWS-LC			28	
+Formally verified implementations	proofs			28	
+Formally verified implementations	VST with			28	
+Formally verified implementations	CompCert			28	
+Formally verified implementations	Cryptol and			28	
+Formally verified implementations	SAW			28	
+Formally verified implementations	EasyCrypt			28	
+Formally verified implementations	Tamarin			28	
+Deprecated, disallowed, and withdrawn algorithms	MD5			32	Not acceptable
+Deprecated, disallowed, and withdrawn algorithms	generation			33	where NIST protocol-
+Deprecated, disallowed, and withdrawn algorithms	verification			33	
+Deprecated, disallowed, and withdrawn algorithms	MD5 and SHA-1 in TLS			33	Deprecated (IETF,
+Deprecated, disallowed, and withdrawn algorithms	1.2 / DTLS 1.2			33	December 2021);
+Deprecated, disallowed, and withdrawn algorithms	signatures			33	HMAC-SHA-1 record
+Deprecated, disallowed, and withdrawn algorithms	DES (FIPS 46-3)			33	Withdrawn 2005-05-
+Deprecated, disallowed, and withdrawn algorithms	Two-key TDEA			33	Encryption
+Deprecated, disallowed, and withdrawn algorithms	Three-key TDEA			34	Encryption
+Deprecated, disallowed, and withdrawn algorithms	Blowfish			34	Never NIST-approved
+Deprecated, disallowed, and withdrawn algorithms	RC4			34	TLS clients and
+Deprecated, disallowed, and withdrawn algorithms	Dual_EC_DRBG			34	Removed from SP
+Deprecated, disallowed, and withdrawn algorithms	bits			34	disallowed;
+Deprecated, disallowed, and withdrawn algorithms	224 bits			35	disallowed;
+Deprecated, disallowed, and withdrawn algorithms	1.0 (protocols)			35	195, March 2021)
+Deprecated, disallowed, and withdrawn algorithms	the 224-bit hash			35	retirement in SP 800-
+Deprecated, disallowed, and withdrawn algorithms	security			35	public draft (2024-10-
+Key storage and module validation	FIPS 140-3	FIPS 140-3		43	
+Key storage and module validation	FIPS 140-2	FIPS 140-2		43	
+Key storage and module validation	TPM 2.0	TPM 2.0		43	
+Key storage and module validation	Library	Library		43	
+Key storage and module validation	WebAuthn	WebAuthn		43	
+Key storage and module validation	Level 3	Level 3		43	
+Key storage and module validation	CTAP	CTAP		43	
+Key storage and module validation	FIPS 201-3	FIPS 201-3		43	
+Protocols	TLS 1.3			44	Forbids key-share      RFC
+Protocols	TLS 1.3 PQ/T			44	Hybrid shared secret
+Protocols	hybrid groups			44	from a classical and
+Protocols	SSH PQ/T			44	Informational, not
+Protocols	hybrid key			44	Standards Track
+Protocols	exchange			44	
+Protocols	HPKE			44	Modes Base, PSK,
+Protocols	MLS			44	Asynchronous group RFC 942
+Protocols	Noise Protocol Revisi			44	Handshake patterns
+Protocols	WireGuard			44	Optional 32-byte PSK
+Protocols	Signal PQXDH			44	Post-quantum
+Timestamping and transparency	Time-Stamp			45	
+Timestamping and transparency	OpenTimestamps			45	
+Timestamping and transparency	Certificate			46	
+Timestamping and transparency	Transparency 2.0			46	
+Timestamping and transparency	SCITT			47	

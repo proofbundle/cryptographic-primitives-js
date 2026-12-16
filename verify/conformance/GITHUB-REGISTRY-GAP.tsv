@@ -1,0 +1,312 @@
+primitive	category	implemented	module	github_registry
+SHA-224	hash	true	primitives/01-hash/001-sha-224.js	in-github
+SHA-256	hash	true	primitives/01-hash/002-sha-256.js	in-github
+SHA-384	hash	true	primitives/01-hash/003-sha-384.js	in-github
+SHA-512	hash	true	primitives/01-hash/004-sha-512.js	in-github
+SHA-512/224	hash	true	primitives/01-hash/005-sha-512-224.js	in-github
+SHA-512/256	hash	true	primitives/01-hash/006-sha-512-256.js	in-github
+SHA3-224	hash	true	primitives/01-hash/007-sha3-224.js	in-github
+SHA3-256	hash	true	primitives/01-hash/008-sha3-256.js	in-github
+SHA3-384	hash	true	primitives/01-hash/009-sha3-384.js	in-github
+SHA3-512	hash	true	primitives/01-hash/010-sha3-512.js	in-github
+Keccak-256	hash	true	primitives/01-hash/011-keccak-256.js	in-github
+BLAKE2b	hash	true	primitives/01-hash/012-blake2b.js	MISSING-IN-GITHUB
+BLAKE2s	hash	true	primitives/01-hash/013-blake2s.js	MISSING-IN-GITHUB
+BLAKE2sp	hash	false	primitives/01-hash/014-blake2sp.js	MISSING-IN-GITHUB
+BLAKE3	hash	true	primitives/01-hash/015-blake3.js	in-github
+BLAKE	hash	false	primitives/01-hash/016-blake.js	MISSING-IN-GITHUB
+Grøstl	hash	false	primitives/01-hash/017-gr-stl.js	MISSING-IN-GITHUB
+JH	hash	false	primitives/01-hash/018-jh.js	MISSING-IN-GITHUB
+Whirlpool	hash	false	primitives/01-hash/019-whirlpool.js	MISSING-IN-GITHUB
+Streebog	hash	false	primitives/01-hash/020-streebog.js	MISSING-IN-GITHUB
+SM3	hash	true	primitives/01-hash/021-sm3.js	MISSING-IN-GITHUB
+RIPEMD-160	hash	true	primitives/01-hash/022-ripemd-160.js	MISSING-IN-GITHUB
+RIPEMD-320	hash	false	primitives/01-hash/023-ripemd-320.js	MISSING-IN-GITHUB
+Tiger	hash	false	primitives/01-hash/024-tiger.js	MISSING-IN-GITHUB
+SHA-1	hash	true	primitives/01-hash/025-sha-1.js	in-github
+SHA-0	hash	true	primitives/01-hash/026-sha-0.js	MISSING-IN-GITHUB
+MD5	hash	true	primitives/01-hash/027-md5.js	in-github
+MD4	hash	true	primitives/01-hash/028-md4.js	MISSING-IN-GITHUB
+MD2	hash	false	primitives/01-hash/029-md2.js	MISSING-IN-GITHUB
+Poseidon2	hash	false	primitives/01-hash/030-poseidon2.js	MISSING-IN-GITHUB
+Prime	hash	false	primitives/01-hash/031-prime.js	MISSING-IN-GITHUB
+MiMC	hash	false	primitives/01-hash/032-mimc.js	MISSING-IN-GITHUB
+Pedersen hash	hash	false	primitives/01-hash/033-pedersen-hash.js	MISSING-IN-GITHUB
+SHAKE128	hash-xof	true	primitives/02-hash-xof/001-shake128.js	in-github
+SHAKE256	hash-xof	true	primitives/02-hash-xof/002-shake256.js	in-github
+TupleHash256	hash-xof	true	primitives/02-hash-xof/003-tuplehash256.js	MISSING-IN-GITHUB
+ParallelHash256	hash-xof	false	primitives/02-hash-xof/004-parallelhash256.js	MISSING-IN-GITHUB
+TurboSHAKE256	hash-xof	false	primitives/02-hash-xof/005-turboshake256.js	MISSING-IN-GITHUB
+BLAKE2X	hash-xof	false	primitives/02-hash-xof/006-blake2x.js	MISSING-IN-GITHUB
+BLAKE3 XOF mode	hash-xof	false	primitives/02-hash-xof/007-blake3-xof-mode.js	MISSING-IN-GITHUB
+Argon2id	kdf	false	primitives/03-kdf/001-argon2id.js	in-github
+scrypt	kdf	true	primitives/03-kdf/002-scrypt.js	in-github
+bcrypt	kdf	false	primitives/03-kdf/003-bcrypt.js	MISSING-IN-GITHUB
+yescrypt	kdf	false	primitives/03-kdf/004-yescrypt.js	MISSING-IN-GITHUB
+PBKDF2	kdf	true	primitives/03-kdf/005-pbkdf2.js	MISSING-IN-GITHUB
+Balloon hashing	kdf	false	primitives/03-kdf/006-balloon-hashing.js	MISSING-IN-GITHUB
+HKDF	kdf	true	primitives/03-kdf/007-hkdf.js	MISSING-IN-GITHUB
+feedback and double-pipeline modes	kdf	false	primitives/03-kdf/008-feedback-and-double-pipeline-modes.js	MISSING-IN-GITHUB
+One-step and two-step KDF	kdf	false	primitives/03-kdf/009-one-step-and-two-step-kdf.js	MISSING-IN-GITHUB
+ANSI X9.63 KDF	kdf	true	primitives/03-kdf/010-ansi-x9-63-kdf.js	MISSING-IN-GITHUB
+HKDF-Expand-Label	kdf	true	primitives/03-kdf/011-hkdf-expand-label.js	MISSING-IN-GITHUB
+CMAC (AES-CMAC)	mac	true	primitives/04-mac/001-cmac-aes-cmac.js	MISSING-IN-GITHUB
+GMAC	mac	true	primitives/04-mac/002-gmac.js	MISSING-IN-GITHUB
+Poly1305	mac	true	primitives/04-mac/003-poly1305.js	MISSING-IN-GITHUB
+BLAKE3 keyed mode	mac	true	primitives/04-mac/004-blake3-keyed-mode.js	MISSING-IN-GITHUB
+CBC-MAC	mac	true	primitives/04-mac/005-cbc-mac.js	MISSING-IN-GITHUB
+PMAC	mac	false	primitives/04-mac/006-pmac.js	MISSING-IN-GITHUB
+Chaskey	mac	false	primitives/04-mac/007-chaskey.js	MISSING-IN-GITHUB
+AES-256 (Rijndael)	block-cipher	true	primitives/05-block-cipher/001-aes-256-rijndael.js	MISSING-IN-GITHUB
+Camellia	block-cipher	false	primitives/05-block-cipher/002-camellia.js	MISSING-IN-GITHUB
+ARIA	block-cipher	false	primitives/05-block-cipher/003-aria.js	MISSING-IN-GITHUB
+SEED	block-cipher	false	primitives/05-block-cipher/004-seed.js	MISSING-IN-GITHUB
+LEA	block-cipher	false	primitives/05-block-cipher/005-lea.js	MISSING-IN-GITHUB
+SM4	block-cipher	false	primitives/05-block-cipher/006-sm4.js	MISSING-IN-GITHUB
+Kuznyechik	block-cipher	false	primitives/05-block-cipher/007-kuznyechik.js	MISSING-IN-GITHUB
+Magma	block-cipher	false	primitives/05-block-cipher/008-magma.js	MISSING-IN-GITHUB
+Kalyna	block-cipher	false	primitives/05-block-cipher/009-kalyna.js	MISSING-IN-GITHUB
+Serpent	block-cipher	false	primitives/05-block-cipher/010-serpent.js	MISSING-IN-GITHUB
+Twofish	block-cipher	false	primitives/05-block-cipher/011-twofish.js	MISSING-IN-GITHUB
+MARS	block-cipher	false	primitives/05-block-cipher/012-mars.js	MISSING-IN-GITHUB
+RC6	block-cipher	false	primitives/05-block-cipher/013-rc6.js	MISSING-IN-GITHUB
+DES	block-cipher	false	primitives/05-block-cipher/014-des.js	MISSING-IN-GITHUB
+Blowfish	block-cipher	false	primitives/05-block-cipher/015-blowfish.js	MISSING-IN-GITHUB
+IDEA	block-cipher	false	primitives/05-block-cipher/016-idea.js	MISSING-IN-GITHUB
+256	block-cipher	false	primitives/05-block-cipher/017-256.js	MISSING-IN-GITHUB
+RC2	block-cipher	false	primitives/05-block-cipher/018-rc2.js	MISSING-IN-GITHUB
+RC5	block-cipher	false	primitives/05-block-cipher/019-rc5.js	MISSING-IN-GITHUB
+Skipjack	block-cipher	false	primitives/05-block-cipher/020-skipjack.js	MISSING-IN-GITHUB
+PRESENT	block-cipher	false	primitives/05-block-cipher/021-present.js	MISSING-IN-GITHUB
+ECB	mode	true	primitives/06-mode/001-ecb.js	MISSING-IN-GITHUB
+CBC	mode	true	primitives/06-mode/002-cbc.js	MISSING-IN-GITHUB
+CFB	mode	true	primitives/06-mode/003-cfb.js	MISSING-IN-GITHUB
+OFB	mode	true	primitives/06-mode/004-ofb.js	MISSING-IN-GITHUB
+CTR	mode	true	primitives/06-mode/005-ctr.js	MISSING-IN-GITHUB
+XTS-AES	mode	true	primitives/06-mode/006-xts-aes.js	MISSING-IN-GITHUB
+Adiantum	mode	false	primitives/06-mode/007-adiantum.js	MISSING-IN-GITHUB
+HCTR2	mode	false	primitives/06-mode/008-hctr2.js	MISSING-IN-GITHUB
+AES-GCM	aead	true	primitives/07-aead/001-aes-gcm.js	MISSING-IN-GITHUB
+AES-CCM	aead	false	primitives/07-aead/002-aes-ccm.js	MISSING-IN-GITHUB
+ChaCha20-Poly1305	aead	true	primitives/07-aead/003-chacha20-poly1305.js	in-github
+XChaCha20-Poly1305	aead	true	primitives/07-aead/004-xchacha20-poly1305.js	in-github
+AES-GCM-SIV	aead	false	primitives/07-aead/005-aes-gcm-siv.js	MISSING-IN-GITHUB
+AES-SIV	aead	false	primitives/07-aead/006-aes-siv.js	MISSING-IN-GITHUB
+AES-OCB (OCB3)	aead	false	primitives/07-aead/007-aes-ocb-ocb3.js	MISSING-IN-GITHUB
+AES-EAX	aead	false	primitives/07-aead/008-aes-eax.js	MISSING-IN-GITHUB
+Ascon-AEAD128	aead	false	primitives/07-aead/009-ascon-aead128.js	MISSING-IN-GITHUB
+Deoxys-II	aead	false	primitives/07-aead/010-deoxys-ii.js	MISSING-IN-GITHUB
+COLM	aead	false	primitives/07-aead/011-colm.js	MISSING-IN-GITHUB
+ACORN	aead	false	primitives/07-aead/012-acorn.js	MISSING-IN-GITHUB
+MORUS	aead	false	primitives/07-aead/013-morus.js	MISSING-IN-GITHUB
+example AES-CBC with HMAC-SHA-256)	aead	false	primitives/07-aead/014-example-aes-cbc-with-hmac-sha-256.js	MISSING-IN-GITHUB
+ChaCha20	stream-cipher	true	primitives/08-stream-cipher/001-chacha20.js	MISSING-IN-GITHUB
+XChaCha20	stream-cipher	true	primitives/08-stream-cipher/002-xchacha20.js	MISSING-IN-GITHUB
+HC-128	stream-cipher	false	primitives/08-stream-cipher/003-hc-128.js	MISSING-IN-GITHUB
+Rabbit	stream-cipher	false	primitives/08-stream-cipher/004-rabbit.js	MISSING-IN-GITHUB
+SOSEMANUK	stream-cipher	false	primitives/08-stream-cipher/005-sosemanuk.js	MISSING-IN-GITHUB
+Trivium	stream-cipher	false	primitives/08-stream-cipher/006-trivium.js	MISSING-IN-GITHUB
+128a	stream-cipher	false	primitives/08-stream-cipher/007-128a.js	MISSING-IN-GITHUB
+MICKEY 2.0	stream-cipher	false	primitives/08-stream-cipher/008-mickey-2-0.js	MISSING-IN-GITHUB
+SNOW 3G	stream-cipher	false	primitives/08-stream-cipher/009-snow-3g.js	MISSING-IN-GITHUB
+Vi	stream-cipher	false	primitives/08-stream-cipher/010-vi.js	MISSING-IN-GITHUB
+ZUC	stream-cipher	false	primitives/08-stream-cipher/011-zuc.js	MISSING-IN-GITHUB
+RC4 (ARC4)	stream-cipher	false	primitives/08-stream-cipher/012-rc4-arc4.js	MISSING-IN-GITHUB
+E0	stream-cipher	false	primitives/08-stream-cipher/013-e0.js	MISSING-IN-GITHUB
+Spritz	stream-cipher	false	primitives/08-stream-cipher/014-spritz.js	MISSING-IN-GITHUB
+RSAES-PKCS1-v1_5	pke	true	primitives/09-pke/001-rsaes-pkcs1-v1-5.js	MISSING-IN-GITHUB
+RSA-KEM	pke	false	primitives/09-pke/002-rsa-kem.js	MISSING-IN-GITHUB
+ECIES	pke	false	primitives/09-pke/003-ecies.js	MISSING-IN-GITHUB
+ElGamal encryption	pke	false	primitives/09-pke/004-elgamal-encryption.js	MISSING-IN-GITHUB
+Paillier	pke	false	primitives/09-pke/005-paillier.js	MISSING-IN-GITHUB
+Rabin	pke	false	primitives/09-pke/006-rabin.js	MISSING-IN-GITHUB
+Cramer-Shoup	pke	false	primitives/09-pke/007-cramer-shoup.js	MISSING-IN-GITHUB
+Goldwasser-Micali	pke	false	primitives/09-pke/008-goldwasser-micali.js	MISSING-IN-GITHUB
+Finite-field Diffie-Hellman (FFDHE groups ffdhe2048 to ffdhe8192)	key-exchange	false	primitives/10-key-exchange/001-finite-field-diffie-hellman-ffdhe-groups-ffdhe2048-to-ffdhe8192.js	MISSING-IN-GITHUB
+ECDH (ECC CDH)	key-exchange	false	primitives/10-key-exchange/002-ecdh-ecc-cdh.js	MISSING-IN-GITHUB
+X25519	key-exchange	true	primitives/10-key-exchange/003-x25519.js	in-github
+X448	key-exchange	false	primitives/10-key-exchange/004-x448.js	in-github
+X25519MLKEM768 (hybrid)	key-exchange	false	primitives/10-key-exchange/005-x25519mlkem768-hybrid.js	MISSING-IN-GITHUB
+SecP384r1MLKEM1024 (hybrid)	key-exchange	false	primitives/10-key-exchange/006-secp384r1mlkem1024-hybrid.js	MISSING-IN-GITHUB
+OPAQUE	key-exchange	false	primitives/10-key-exchange/007-opaque.js	MISSING-IN-GITHUB
+CPace	key-exchange	false	primitives/10-key-exchange/008-cpace.js	MISSING-IN-GITHUB
+SRP-6a	key-exchange	false	primitives/10-key-exchange/009-srp-6a.js	MISSING-IN-GITHUB
+J-PAKE	key-exchange	false	primitives/10-key-exchange/010-j-pake.js	MISSING-IN-GITHUB
+Noise Protocol Framework	key-exchange	false	primitives/10-key-exchange/011-noise-protocol-framework.js	MISSING-IN-GITHUB
+Double Ratchet	key-exchange	false	primitives/10-key-exchange/012-double-ratchet.js	MISSING-IN-GITHUB
+MLS (TreeKEM)	key-exchange	false	primitives/10-key-exchange/013-mls-treekem.js	MISSING-IN-GITHUB
+Ed25519	signature	true	primitives/11-signature/001-ed25519.js	in-github
+Ed448	signature	false	primitives/11-signature/002-ed448.js	in-github
+Ed448ph	signature	false	primitives/11-signature/003-ed448ph.js	MISSING-IN-GITHUB
+ECDSA	signature	true	primitives/11-signature/004-ecdsa.js	MISSING-IN-GITHUB
+Deterministic	signature	false	primitives/11-signature/005-deterministic.js	MISSING-IN-GITHUB
+ECDSA	signature	false	primitives/11-signature/006-ecdsa.js	MISSING-IN-GITHUB
+RSASSA-PSS	signature	true	primitives/11-signature/007-rsassa-pss.js	MISSING-IN-GITHUB
+RSASSA-PKCS1-v1_5	signature	true	primitives/11-signature/008-rsassa-pkcs1-v1-5.js	MISSING-IN-GITHUB
+DSA	signature	false	primitives/11-signature/009-dsa.js	MISSING-IN-GITHUB
+Schnorr signatures	signature	false	primitives/11-signature/010-schnorr-signatures.js	MISSING-IN-GITHUB
+BLS signatures	signature	false	primitives/11-signature/011-bls-signatures.js	MISSING-IN-GITHUB
+SM2 signature	signature	false	primitives/11-signature/012-sm2-signature.js	MISSING-IN-GITHUB
+GOST R 34.10-2012	signature	false	primitives/11-signature/013-gost-r-34-10-2012.js	MISSING-IN-GITHUB
+FROST threshold	signature	false	primitives/11-signature/014-frost-threshold.js	MISSING-IN-GITHUB
+Schnorr	signature	false	primitives/11-signature/015-schnorr.js	MISSING-IN-GITHUB
+MuSig2	signature	false	primitives/11-signature/016-musig2.js	MISSING-IN-GITHUB
+RSA blind signatures (RSABSSA)	signature	false	primitives/11-signature/017-rsa-blind-signatures-rsabssa.js	MISSING-IN-GITHUB
+Ring signatures	signature	false	primitives/11-signature/018-ring-signatures.js	MISSING-IN-GITHUB
+Group signatures	signature	false	primitives/11-signature/019-group-signatures.js	MISSING-IN-GITHUB
+P-256	curve	false	primitives/12-curve/001-p-256.js	MISSING-IN-GITHUB
+P-384	curve	false	primitives/12-curve/002-p-384.js	MISSING-IN-GITHUB
+P-521	curve	false	primitives/12-curve/003-p-521.js	MISSING-IN-GITHUB
+P-224	curve	false	primitives/12-curve/004-p-224.js	MISSING-IN-GITHUB
+P-192	curve	false	primitives/12-curve/005-p-192.js	MISSING-IN-GITHUB
+secp256k1	curve	true	primitives/12-curve/006-secp256k1.js	MISSING-IN-GITHUB
+Curve25519	curve	false	primitives/12-curve/007-curve25519.js	MISSING-IN-GITHUB
+edwards25519	curve	false	primitives/12-curve/008-edwards25519.js	MISSING-IN-GITHUB
+Curve448	curve	false	primitives/12-curve/009-curve448.js	MISSING-IN-GITHUB
+edwards448	curve	false	primitives/12-curve/010-edwards448.js	MISSING-IN-GITHUB
+Ristretto255	curve	false	primitives/12-curve/011-ristretto255.js	MISSING-IN-GITHUB
+Decaf448	curve	false	primitives/12-curve/012-decaf448.js	MISSING-IN-GITHUB
+FRP256v1	curve	false	primitives/12-curve/013-frp256v1.js	MISSING-IN-GITHUB
+SM2 curve	curve	false	primitives/12-curve/014-sm2-curve.js	MISSING-IN-GITHUB
+GOST R 34.10 curves	curve	false	primitives/12-curve/015-gost-r-34-10-curves.js	MISSING-IN-GITHUB
+to B-571	curve	false	primitives/12-curve/016-to-b-571.js	MISSING-IN-GITHUB
+BLS12-381	curve	false	primitives/12-curve/017-bls12-381.js	MISSING-IN-GITHUB
+BLS12-377	curve	false	primitives/12-curve/018-bls12-377.js	MISSING-IN-GITHUB
+BN254	curve	false	primitives/12-curve/019-bn254.js	MISSING-IN-GITHUB
+curves	curve	false	primitives/12-curve/020-curves.js	MISSING-IN-GITHUB
+Jubjub	curve	false	primitives/12-curve/021-jubjub.js	MISSING-IN-GITHUB
+Baby Jubjub	curve	false	primitives/12-curve/022-baby-jubjub.js	MISSING-IN-GITHUB
+Bandersnatch	curve	false	primitives/12-curve/023-bandersnatch.js	MISSING-IN-GITHUB
+secp256k1 /	curve	false	primitives/12-curve/024-secp256k1.js	MISSING-IN-GITHUB
+secq256k1	curve	false	primitives/12-curve/025-secq256k1.js	MISSING-IN-GITHUB
+Fourℚ (FourQ)	curve	false	primitives/12-curve/026-four-fourq.js	MISSING-IN-GITHUB
+SIKE and SIDH	curve	false	primitives/12-curve/027-sike-and-sidh.js	MISSING-IN-GITHUB
+curves	curve	false	primitives/12-curve/028-curves.js	MISSING-IN-GITHUB
+CSIDH curves	curve	false	primitives/12-curve/029-csidh-curves.js	MISSING-IN-GITHUB
+HQC	post-quantum	false	primitives/13-post-quantum/001-hqc.js	MISSING-IN-GITHUB
+Classic McEliece	post-quantum	false	primitives/13-post-quantum/002-classic-mceliece.js	MISSING-IN-GITHUB
+BIKE	post-quantum	false	primitives/13-post-quantum/003-bike.js	MISSING-IN-GITHUB
+FrodoKEM	post-quantum	false	primitives/13-post-quantum/004-frodokem.js	MISSING-IN-GITHUB
+mlkem768x25519	post-quantum	false	primitives/13-post-quantum/005-mlkem768x25519.js	MISSING-IN-GITHUB
+SecP384r1MLKEM1024	post-quantum	false	primitives/13-post-quantum/006-secp384r1mlkem1024.js	MISSING-IN-GITHUB
+ML-DSA-87	post-quantum	false	primitives/13-post-quantum/007-ml-dsa-87.js	in-github
+FN-DSA	post-quantum	false	primitives/13-post-quantum/008-fn-dsa.js	MISSING-IN-GITHUB
+Additional signature	post-quantum	false	primitives/13-post-quantum/009-additional-signature.js	MISSING-IN-GITHUB
+HAWK	post-quantum	false	primitives/13-post-quantum/010-hawk.js	MISSING-IN-GITHUB
+SLH-DSA limited-signature parameter sets	post-quantum	false	primitives/13-post-quantum/011-slh-dsa-limited-signature-parameter-sets.js	MISSING-IN-GITHUB
+Rainbow	post-quantum	false	primitives/13-post-quantum/012-rainbow.js	MISSING-IN-GITHUB
+SIKE	post-quantum	false	primitives/13-post-quantum/013-sike.js	MISSING-IN-GITHUB
+them after 2035. Claimed quantum breaks o	post-quantum	false	primitives/13-post-quantum/014-them-after-2035-claimed-quantum-breaks-o.js	MISSING-IN-GITHUB
+Hash commitment	commitment	true	primitives/14-commitment/001-hash-commitment.js	MISSING-IN-GITHUB
+Pedersen commitment	commitment	false	primitives/14-commitment/002-pedersen-commitment.js	MISSING-IN-GITHUB
+FRI	commitment	false	primitives/14-commitment/003-fri.js	MISSING-IN-GITHUB
+Sigma protocols	commitment	false	primitives/14-commitment/004-sigma-protocols.js	MISSING-IN-GITHUB
+Fiat-Shamir transform	commitment	false	primitives/14-commitment/005-fiat-shamir-transform.js	MISSING-IN-GITHUB
+Groth16	commitment	false	primitives/14-commitment/006-groth16.js	MISSING-IN-GITHUB
+PLONK and variants	commitment	false	primitives/14-commitment/007-plonk-and-variants.js	MISSING-IN-GITHUB
+STARK	commitment	false	primitives/14-commitment/008-stark.js	MISSING-IN-GITHUB
+Bulletproofs	commitment	false	primitives/14-commitment/009-bulletproofs.js	MISSING-IN-GITHUB
+HyperNova	commitment	false	primitives/14-commitment/010-hypernova.js	MISSING-IN-GITHUB
+Spartan	commitment	false	primitives/14-commitment/011-spartan.js	MISSING-IN-GITHUB
+Shamir secret sharing	commitment	true	primitives/14-commitment/012-shamir-secret-sharing.js	MISSING-IN-GITHUB
+oblivious transfer	commitment	false	primitives/14-commitment/013-oblivious-transfer.js	MISSING-IN-GITHUB
+CKKS	commitment	false	primitives/14-commitment/014-ckks.js	MISSING-IN-GITHUB
+bilinear accumulator	commitment	false	primitives/14-commitment/015-bilinear-accumulator.js	MISSING-IN-GITHUB
+Merkle tree	content-addressing	false	primitives/15-content-addressing/001-merkle-tree.js	MISSING-IN-GITHUB
+Certificate Transparency log	content-addressing	false	primitives/15-content-addressing/002-certificate-transparency-log.js	MISSING-IN-GITHUB
+tree	content-addressing	false	primitives/15-content-addressing/003-tree.js	MISSING-IN-GITHUB
+Merkle Mountain Range	content-addressing	false	primitives/15-content-addressing/004-merkle-mountain-range.js	MISSING-IN-GITHUB
+Sparse Merkle tree	content-addressing	false	primitives/15-content-addressing/005-sparse-merkle-tree.js	MISSING-IN-GITHUB
+Merkle-Patricia trie	content-addressing	false	primitives/15-content-addressing/006-merkle-patricia-trie.js	MISSING-IN-GITHUB
+Verkle tree	content-addressing	false	primitives/15-content-addressing/007-verkle-tree.js	MISSING-IN-GITHUB
+Hash chain	content-addressing	false	primitives/15-content-addressing/008-hash-chain.js	MISSING-IN-GITHUB
+IPFS CID v0 and v1	content-addressing	false	primitives/15-content-addressing/009-ipfs-cid-v0-and-v1.js	MISSING-IN-GITHUB
+Multihash	content-addressing	false	primitives/15-content-addressing/010-multihash.js	MISSING-IN-GITHUB
+IPLD	content-addressing	false	primitives/15-content-addressing/011-ipld.js	MISSING-IN-GITHUB
+OCI and Docker content	content-addressing	false	primitives/15-content-addressing/012-oci-and-docker-content.js	MISSING-IN-GITHUB
+digests	content-addressing	false	primitives/15-content-addressing/013-digests.js	MISSING-IN-GITHUB
+Bao	content-addressing	false	primitives/15-content-addressing/014-bao.js	MISSING-IN-GITHUB
+Content-defined chunking	content-addressing	false	primitives/15-content-addressing/015-content-defined-chunking.js	MISSING-IN-GITHUB
+Amazon S3 checksums	content-addressing	false	primitives/15-content-addressing/016-amazon-s3-checksums.js	MISSING-IN-GITHUB
+Sigstore Rekor	content-addressing	false	primitives/15-content-addressing/017-sigstore-rekor.js	MISSING-IN-GITHUB
+provenance	content-addressing	false	primitives/15-content-addressing/018-provenance.js	MISSING-IN-GITHUB
+OpenTimestamps	content-addressing	false	primitives/15-content-addressing/019-opentimestamps.js	MISSING-IN-GITHUB
+RFC 3161 Time-Stamp Protocol	content-addressing	false	primitives/15-content-addressing/020-rfc-3161-time-stamp-protocol.js	MISSING-IN-GITHUB
+Roughtime	content-addressing	false	primitives/15-content-addressing/021-roughtime.js	MISSING-IN-GITHUB
+CTR_DRBG	rng	false	primitives/16-rng/001-ctr-drbg.js	MISSING-IN-GITHUB
+Entropy source requirements	rng	false	primitives/16-rng/002-entropy-source-requirements.js	MISSING-IN-GITHUB
+RBG constructions	rng	false	primitives/16-rng/003-rbg-constructions.js	MISSING-IN-GITHUB
+Dual_EC_DRBG	rng	false	primitives/16-rng/004-dual-ec-drbg.js	MISSING-IN-GITHUB
+Fortuna	rng	false	primitives/16-rng/005-fortuna.js	MISSING-IN-GITHUB
+Yarrow	rng	false	primitives/16-rng/006-yarrow.js	MISSING-IN-GITHUB
+Linux getrandom and	rng	false	primitives/16-rng/007-linux-getrandom-and.js	MISSING-IN-GITHUB
+arc4random	rng	false	primitives/16-rng/008-arc4random.js	MISSING-IN-GITHUB
+Windows BCryptGenRandom	rng	false	primitives/16-rng/009-windows-bcryptgenrandom.js	MISSING-IN-GITHUB
+ASN.1 DER and BER	encoding	false	primitives/17-encoding/001-asn-1-der-and-ber.js	MISSING-IN-GITHUB
+PEM	encoding	false	primitives/17-encoding/002-pem.js	MISSING-IN-GITHUB
+X.509 certificates and CRLs	encoding	false	primitives/17-encoding/003-x-509-certificates-and-crls.js	MISSING-IN-GITHUB
+COSE	encoding	false	primitives/17-encoding/004-cose.js	MISSING-IN-GITHUB
+CBOR	encoding	false	primitives/17-encoding/005-cbor.js	MISSING-IN-GITHUB
+JSON Canonicalization	encoding	false	primitives/17-encoding/006-json-canonicalization.js	MISSING-IN-GITHUB
+Scheme (JCS)	encoding	false	primitives/17-encoding/007-scheme-jcs.js	MISSING-IN-GITHUB
+OpenPGP	encoding	false	primitives/17-encoding/008-openpgp.js	MISSING-IN-GITHUB
+SSH public key and OpenSSH	encoding	false	primitives/17-encoding/009-ssh-public-key-and-openssh.js	MISSING-IN-GITHUB
+private key formats	encoding	false	primitives/17-encoding/010-private-key-formats.js	MISSING-IN-GITHUB
+age	encoding	false	primitives/17-encoding/011-age.js	MISSING-IN-GITHUB
+PASETO	encoding	false	primitives/17-encoding/012-paseto.js	MISSING-IN-GITHUB
+EverCrypt	verified-impl	false	primitives/18-verified-impl/001-evercrypt.js	MISSING-IN-GITHUB
+Vale	verified-impl	false	primitives/18-verified-impl/002-vale.js	MISSING-IN-GITHUB
+Fiat-Crypto	verified-impl	false	primitives/18-verified-impl/003-fiat-crypto.js	MISSING-IN-GITHUB
+Jasmin and	verified-impl	false	primitives/18-verified-impl/004-jasmin-and.js	MISSING-IN-GITHUB
+libjade	verified-impl	false	primitives/18-verified-impl/005-libjade.js	MISSING-IN-GITHUB
+libcrux	verified-impl	false	primitives/18-verified-impl/006-libcrux.js	MISSING-IN-GITHUB
+s2n-bignum	verified-impl	false	primitives/18-verified-impl/007-s2n-bignum.js	MISSING-IN-GITHUB
+AWS-LC	verified-impl	false	primitives/18-verified-impl/008-aws-lc.js	MISSING-IN-GITHUB
+proofs	verified-impl	false	primitives/18-verified-impl/009-proofs.js	MISSING-IN-GITHUB
+VST with	verified-impl	false	primitives/18-verified-impl/010-vst-with.js	MISSING-IN-GITHUB
+CompCert	verified-impl	false	primitives/18-verified-impl/011-compcert.js	MISSING-IN-GITHUB
+Cryptol and	verified-impl	false	primitives/18-verified-impl/012-cryptol-and.js	MISSING-IN-GITHUB
+SAW	verified-impl	false	primitives/18-verified-impl/013-saw.js	MISSING-IN-GITHUB
+EasyCrypt	verified-impl	false	primitives/18-verified-impl/014-easycrypt.js	MISSING-IN-GITHUB
+Tamarin	verified-impl	false	primitives/18-verified-impl/015-tamarin.js	MISSING-IN-GITHUB
+MD5	deprecated	false	primitives/19-deprecated/001-md5.js	in-github
+generation	deprecated	false	primitives/19-deprecated/002-generation.js	MISSING-IN-GITHUB
+verification	deprecated	false	primitives/19-deprecated/003-verification.js	MISSING-IN-GITHUB
+MD5 and SHA-1 in TLS	deprecated	false	primitives/19-deprecated/004-md5-and-sha-1-in-tls.js	MISSING-IN-GITHUB
+1.2 / DTLS 1.2	deprecated	false	primitives/19-deprecated/005-1-2-dtls-1-2.js	MISSING-IN-GITHUB
+signatures	deprecated	false	primitives/19-deprecated/006-signatures.js	MISSING-IN-GITHUB
+DES (FIPS 46-3)	deprecated	false	primitives/19-deprecated/007-des-fips-46-3.js	MISSING-IN-GITHUB
+Two-key TDEA	deprecated	false	primitives/19-deprecated/008-two-key-tdea.js	MISSING-IN-GITHUB
+Three-key TDEA	deprecated	false	primitives/19-deprecated/009-three-key-tdea.js	MISSING-IN-GITHUB
+Blowfish	deprecated	false	primitives/19-deprecated/010-blowfish.js	MISSING-IN-GITHUB
+RC4	deprecated	false	primitives/19-deprecated/011-rc4.js	MISSING-IN-GITHUB
+Dual_EC_DRBG	deprecated	false	primitives/19-deprecated/012-dual-ec-drbg.js	MISSING-IN-GITHUB
+bits	deprecated	false	primitives/19-deprecated/013-bits.js	MISSING-IN-GITHUB
+224 bits	deprecated	false	primitives/19-deprecated/014-224-bits.js	MISSING-IN-GITHUB
+1.0 (protocols)	deprecated	false	primitives/19-deprecated/015-1-0-protocols.js	MISSING-IN-GITHUB
+the 224-bit hash	deprecated	false	primitives/19-deprecated/016-the-224-bit-hash.js	MISSING-IN-GITHUB
+security	deprecated	false	primitives/19-deprecated/017-security.js	MISSING-IN-GITHUB
+FIPS 140-3	unclassified	false	primitives/20-unclassified/001-fips-140-3.js	MISSING-IN-GITHUB
+FIPS 140-2	unclassified	false	primitives/20-unclassified/002-fips-140-2.js	MISSING-IN-GITHUB
+TPM 2.0	unclassified	false	primitives/20-unclassified/003-tpm-2-0.js	MISSING-IN-GITHUB
+Library	unclassified	false	primitives/20-unclassified/004-library.js	MISSING-IN-GITHUB
+WebAuthn	unclassified	false	primitives/20-unclassified/005-webauthn.js	MISSING-IN-GITHUB
+Level 3	unclassified	false	primitives/20-unclassified/006-level-3.js	MISSING-IN-GITHUB
+CTAP	unclassified	false	primitives/20-unclassified/007-ctap.js	MISSING-IN-GITHUB
+FIPS 201-3	unclassified	false	primitives/20-unclassified/008-fips-201-3.js	MISSING-IN-GITHUB
+TLS 1.3	unclassified	false	primitives/20-unclassified/009-tls-1-3.js	MISSING-IN-GITHUB
+TLS 1.3 PQ/T	unclassified	false	primitives/20-unclassified/010-tls-1-3-pq-t.js	MISSING-IN-GITHUB
+hybrid groups	unclassified	false	primitives/20-unclassified/011-hybrid-groups.js	MISSING-IN-GITHUB
+SSH PQ/T	unclassified	false	primitives/20-unclassified/012-ssh-pq-t.js	MISSING-IN-GITHUB
+hybrid key	unclassified	false	primitives/20-unclassified/013-hybrid-key.js	MISSING-IN-GITHUB
+exchange	unclassified	false	primitives/20-unclassified/014-exchange.js	MISSING-IN-GITHUB
+HPKE	unclassified	false	primitives/20-unclassified/015-hpke.js	MISSING-IN-GITHUB
+MLS	unclassified	false	primitives/20-unclassified/016-mls.js	MISSING-IN-GITHUB
+Noise Protocol Revisi	unclassified	false	primitives/20-unclassified/017-noise-protocol-revisi.js	MISSING-IN-GITHUB
+WireGuard	unclassified	false	primitives/20-unclassified/018-wireguard.js	MISSING-IN-GITHUB
+Signal PQXDH	unclassified	false	primitives/20-unclassified/019-signal-pqxdh.js	MISSING-IN-GITHUB
+Time-Stamp	timestamp	false	primitives/21-timestamp/001-time-stamp.js	MISSING-IN-GITHUB
+OpenTimestamps	timestamp	false	primitives/21-timestamp/002-opentimestamps.js	MISSING-IN-GITHUB
+Certificate	timestamp	false	primitives/21-timestamp/003-certificate.js	MISSING-IN-GITHUB
+Transparency 2.0	timestamp	false	primitives/21-timestamp/004-transparency-2-0.js	MISSING-IN-GITHUB
+SCITT	timestamp	false	primitives/21-timestamp/005-scitt.js	MISSING-IN-GITHUB

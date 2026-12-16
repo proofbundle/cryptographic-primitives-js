@@ -1,0 +1,72 @@
+{
+ "primitive": "secp256k1",
+ "slug": "secp256k1",
+ "category": "curve",
+ "module": "repo/primitives/12-curve/006-secp256k1.js",
+ "ground_truth": {
+  "standard": "SEC 2 / RFC 6979",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 1,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "adv-node-verify",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "Node ECDSA over secp256k1 with SHA-256, IEEE-P1363 encoding"
+   },
+   "input": {
+    "public_key_hex": "047943686e6cb13ee0932ac001f1866e72fdb2c25a51d29b28dcab1984ee8eb9e0f5ff5ec2d4317acf7a185de8474070e6087a574f28378dfbd67f7b24ab3c99a3",
+    "msg_hex": "736563703235366b3120766563746f72",
+    "r_hex": "264f90917a074381b6d5f926e10234182ca730e87c9145c544d2e527bfb18d3f",
+    "s_hex": "a71f8a791d6d6576dee1b6f0591c6df9e9142e71d5898fdceef6bbf31e1b6feb"
+   },
+   "check": {
+    "type": "verify",
+    "expected": true
+   }
+  },
+  {
+   "id": "host-tampered-r",
+   "class": "hostile",
+   "source": {
+    "document": "signature contract",
+    "citation": "changed r must be rejected"
+   },
+   "input": {
+    "public_key_hex": "047943686e6cb13ee0932ac001f1866e72fdb2c25a51d29b28dcab1984ee8eb9e0f5ff5ec2d4317acf7a185de8474070e6087a574f28378dfbd67f7b24ab3c99a3",
+    "msg_hex": "736563703235366b3120766563746f72",
+    "r_hex": "004f90917a074381b6d5f926e10234182ca730e87c9145c544d2e527bfb18d3f",
+    "s_hex": "a71f8a791d6d6576dee1b6f0591c6df9e9142e71d5898fdceef6bbf31e1b6feb"
+   },
+   "check": {
+    "type": "verify",
+    "expected": false
+   }
+  },
+  {
+   "id": "host-tampered-message",
+   "class": "hostile",
+   "source": {
+    "document": "signature contract",
+    "citation": "changed message must be rejected"
+   },
+   "input": {
+    "public_key_hex": "047943686e6cb13ee0932ac001f1866e72fdb2c25a51d29b28dcab1984ee8eb9e0f5ff5ec2d4317acf7a185de8474070e6087a574f28378dfbd67f7b24ab3c99a3",
+    "msg_hex": "736563703235366b3120766563746f52",
+    "r_hex": "264f90917a074381b6d5f926e10234182ca730e87c9145c544d2e527bfb18d3f",
+    "s_hex": "a71f8a791d6d6576dee1b6f0591c6df9e9142e71d5898fdceef6bbf31e1b6feb"
+   },
+   "check": {
+    "type": "verify",
+    "expected": false
+   }
+  }
+ ],
+ "oracle_note": "Signature expectations come from Node/OpenSSL. The deterministic-nonce path is exercised by the module but pinned only indirectly, since Node uses a random k."
+}

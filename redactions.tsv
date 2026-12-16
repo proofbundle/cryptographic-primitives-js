@@ -1,0 +1,13 @@
+file	replacement	count
+adopted/ADOPTED-INDEX.md	machine path -> <host path>	11
+adopted/ADOPTED-PROVENANCE.tsv	machine path -> <host path>	1767
+adopted/A/t_slh_dsa.mjs	machine path -> <host path>	2
+adopted/A/t_ed448.mjs	machine path -> <host path>	1
+adopted/C/crypto_core_from_scratch_20260727/node_modules/safer-buffer/Readme.md	machine path -> <host path>	1
+adopted/C/crypto_core_from_scratch_20260727/node_modules/parse5/README.md	machine path -> <host path>	1
+adopted/C/crypto_core_from_scratch_20260727/proofbundle/proofbundle.html	personal name -> ProofBundle / [name withheld]	1
+adopted/C/crypto_core_from_scratch_20260727/proofbundle/LICENSE-MIT	personal name -> ProofBundle / [name withheld]	1
+verify/audit.py	machine path -> <host path>	3
+verify/conformance/run_conformance.mjs	machine path -> <host path>	1
+verify/conformance/SUMMARY.json	machine path -> <host path>	1
+adopted/ADOPTED-INDEX.md	account name in flattened folder name -> <account>	2

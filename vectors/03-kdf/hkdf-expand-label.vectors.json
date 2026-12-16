@@ -1,0 +1,88 @@
+{
+ "primitive": "hkdf-expand-label",
+ "slug": "hkdf-expand-label",
+ "category": "03-kdf",
+ "module": "repo/primitives/03-kdf/011-hkdf-expand-label.js",
+ "ground_truth": {
+  "standard": "RFC 8446 \u00a77.1",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-py-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "HKDF-Expand over the RFC 8446 HkdfLabel struct"
+   },
+   "input": {
+    "prk_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "label": "key",
+    "context_hex": "",
+    "length": 32
+   },
+   "check": {
+    "type": "equal",
+    "hex": "aca0ab08790488b17907b72622ec5995ed7315c734d1fe235140be018af1aed1"
+   }
+  },
+  {
+   "id": "adv-py-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "HKDF-Expand over the RFC 8446 HkdfLabel struct"
+   },
+   "input": {
+    "prk_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "label": "iv",
+    "context_hex": "",
+    "length": 12
+   },
+   "check": {
+    "type": "equal",
+    "hex": "a8d22deb12278af91d0cf796"
+   }
+  },
+  {
+   "id": "adv-py-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (python-cryptography)",
+    "citation": "HKDF-Expand over the RFC 8446 HkdfLabel struct"
+   },
+   "input": {
+    "prk_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "label": "finished",
+    "context_hex": "aabbcc",
+    "length": 48
+   },
+   "check": {
+    "type": "equal",
+    "hex": "8de11f085e5b9c0cbe3462c3d6ffbcf69875093baf1d0773ab8f099600695b60f47e5b7d85a48f9fc4c0f2c99dcfd415"
+   }
+  },
+  {
+   "id": "host-zero-length",
+   "class": "hostile",
+   "source": {
+    "document": "RFC 8446",
+    "citation": "length 0 is not a valid expand request"
+   },
+   "input": {
+    "prk_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "label": "key",
+    "context_hex": "",
+    "length": 0
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

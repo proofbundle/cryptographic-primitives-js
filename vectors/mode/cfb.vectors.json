@@ -1,0 +1,84 @@
+{
+ "primitive": "cfb",
+ "slug": "cfb",
+ "category": "mode",
+ "module": "repo/primitives/06-mode/003-cfb.js",
+ "ground_truth": {
+  "standard": "NIST SP 800-38A \u00a76.3",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 0,
+  "adversarial": 3,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "adv-node-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "CFB over AES-256, random key and 32-byte message"
+   },
+   "input": {
+    "key_hex": "2bb20c81dbece17e6d34f9ce8031cd0b6a3d2f93eead739d1eb01669c6867003",
+    "iv_hex": "ece4139f7943908b88d8be7fa2c77367",
+    "msg_hex": "c00979d61982160e33e1931990cfe2f6edbe4e5f06284cde7e0a8dd9fb375ef0"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "d17c2df4134fbe896f25dc6263faf5eb36291c1cf5cf41d8cd62c814ec8895eb"
+   }
+  },
+  {
+   "id": "adv-node-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "CFB over AES-256, random key and 48-byte message"
+   },
+   "input": {
+    "key_hex": "8e66217a612d61611e82d2eca2872d82fdbc067f669459b119a13c3f0c094fbc",
+    "iv_hex": "88e73d8f4afb3bbbf5cfc01811be2641",
+    "msg_hex": "919d8003e825e831dfcabfc3cd161face79c40a0795d3973ab57090505d6d75f9fcaf9799c2e66e1ce8661eeebe10b63"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "90564d0d46a1c2550bc1e91758d0d98f955b39b992c82e18f31660cc5d27914746c433598afebb3a19d81eb83e92bea1"
+   }
+  },
+  {
+   "id": "adv-node-2",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "CFB over AES-256, random key and 64-byte message"
+   },
+   "input": {
+    "key_hex": "4e83224ada09c11f8cdaaa74426c61ed66a2541ff5104c49f957707225426584",
+    "iv_hex": "a4610d03b4e2140dc678b167f224f5da",
+    "msg_hex": "8482df6a09fc7dd0946ef4037db8004dbd9d68cdb03792c3648943647b5738f40a26f83091a64932e682d41074c1c02d7b784d138351114f39db9ff5c91024b9"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "50ce62fcc1e3863bd41e92b5f07561d14f247786b9ffadc7384e2fcd21528c8d766fec21d5052efd5de1ff05eeca5c2be677845f6674a9994733de8faebb4bee"
+   }
+  },
+  {
+   "id": "host-misaligned",
+   "class": "hostile",
+   "source": {
+    "document": "mode contract",
+    "citation": "partial block must throw: padding is a policy, not a mode"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "msg_hex": "0000000000000000000000000000000000",
+    "iv_hex": "00000000000000000000000000000000"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

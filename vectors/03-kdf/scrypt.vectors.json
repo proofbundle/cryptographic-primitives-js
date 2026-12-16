@@ -1,0 +1,76 @@
+{
+ "primitive": "scrypt",
+ "slug": "scrypt",
+ "category": "03-kdf",
+ "module": "repo/primitives/03-kdf/002-scrypt.js",
+ "ground_truth": {
+  "standard": "RFC 7914",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 1,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc7914-vec1",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 7914 \u00a712",
+    "citation": "scrypt(\"\", \"\", 16, 1, 1, 64)"
+   },
+   "input": {
+    "password_hex": "",
+    "salt_hex": "",
+    "N": 16,
+    "r": 1,
+    "p": 1,
+    "dklen": 64
+   },
+   "check": {
+    "type": "equal",
+    "hex": "77d6576238657b203b19ca42c18a0497f16b4844e3074ae8dfdffa3fede21442fcd0069ded0948f8326a753a0fc81f17e8d3e0fb2e0d3628cf35e20c38d18906"
+   }
+  },
+  {
+   "id": "adv-node-scrypt",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "scrypt N=2048 r=8 p=2, dkLen=48"
+   },
+   "input": {
+    "password_hex": "70772d736372797074",
+    "salt_hex": "73616c742d736372797074",
+    "N": 2048,
+    "r": 8,
+    "p": 2,
+    "dklen": 48
+   },
+   "check": {
+    "type": "equal",
+    "hex": "b8a3e45cfd36e31a9afafb04be1a535431f5733d875e64334c6ae5e0d2d4a8b5a0e3f164b2b66e1be7ca112006e665be"
+   }
+  },
+  {
+   "id": "host-non-power-of-two",
+   "class": "hostile",
+   "source": {
+    "document": "RFC 7914",
+    "citation": "N must be a power of two; N=1000 must throw"
+   },
+   "input": {
+    "password_hex": "00",
+    "salt_hex": "00",
+    "N": 1000,
+    "r": 1,
+    "p": 1,
+    "dklen": 16
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

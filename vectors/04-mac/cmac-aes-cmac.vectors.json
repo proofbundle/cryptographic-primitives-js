@@ -1,0 +1,112 @@
+{
+ "primitive": "cmac-aes-cmac",
+ "slug": "cmac-aes-cmac",
+ "category": "04-mac",
+ "module": "repo/primitives/04-mac/001-cmac-aes-cmac.js",
+ "ground_truth": {
+  "standard": "RFC 4493 / SP 800-38B",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 4,
+  "adversarial": 1,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc4493-ex1",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 4493",
+    "citation": "Example 1, empty message"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "bb1d6929e95937287fa37d129b756746"
+   }
+  },
+  {
+   "id": "gt-rfc4493-ex2",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 4493",
+    "citation": "Example 2, one block"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "6bc1bee22e409f96e93d7e117393172a"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "070a16b46b4d4144f79bdd9dd04a287c"
+   }
+  },
+  {
+   "id": "gt-rfc4493-ex3",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 4493",
+    "citation": "Example 3, 40 bytes"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "6bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e5130c81c46a35ce411"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "dfa66747de9ae63030ca32611497c827"
+   }
+  },
+  {
+   "id": "gt-rfc4493-ex4",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 4493",
+    "citation": "Example 4, 64 bytes"
+   },
+   "input": {
+    "key_hex": "2b7e151628aed2a6abf7158809cf4f3c",
+    "msg_hex": "6bc1bee22e409f96e93d7e117393172aae2d8a571e03ac9c9eb76fac45af8e5130c81c46a35ce411e5fbc1191a0a52eff69f2445df4f9b17ad2b417be66c3710"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "51f0bebf7e3b9d92fc49741779363cfe"
+   }
+  },
+  {
+   "id": "adv-openssl-aes256",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (openssl)",
+    "citation": "openssl mac CMAC with AES-256-CBC"
+   },
+   "input": {
+    "key_hex": "6060606060606060606060606060606060606060606060606060606060606060",
+    "msg_hex": "636d616320646966666572656e7469616c206d657373616765"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "a15cd2804fc1497fc9009b773e9fa5b8"
+   }
+  },
+  {
+   "id": "host-short-key",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "AES key must be 16 or 32 bytes"
+   },
+   "input": {
+    "key_hex": "1111111111111111",
+    "msg_hex": "00"
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

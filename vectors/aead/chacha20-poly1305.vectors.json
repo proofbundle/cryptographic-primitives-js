@@ -1,0 +1,88 @@
+{
+ "primitive": "chacha20-poly1305",
+ "slug": "chacha20-poly1305",
+ "category": "aead",
+ "module": "repo/primitives/07-aead/003-chacha20-poly1305.js",
+ "ground_truth": {
+  "standard": "RFC 8439 \u00a72.8",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc8439-282",
+   "source": {
+    "document": "RFC 8439",
+    "citation": "\u00a72.8.2 AEAD example (ciphertext:tag)"
+   },
+   "input": {
+    "key_hex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f",
+    "nonce_hex": "070000004041424344454647",
+    "aad_hex": "50515253c0c1c2c3c4c5c6c7",
+    "data_hex": "4c616469657320616e642047656e746c656d656e206f662074686520636c617373206f66202739393a204966204920636f756c64206f6666657220796f75206f6e6c79206f6e652074697020666f7220746865206675747572652c2073756e73637265656e20776f756c642062652069742e"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "d31a8d34648e60db7b86afbc53ef7ec2a4aded51296e08fea9e2b5a736ee62d63dbea45e8ca9671282fafb69da92728b1a71de0a9e060b2905d6a5b67ecd3b3692ddbd7f2d778b8c9803aee328091b58fab324e4fad675945585808b4831d7bc3ff4def08e4b7a9de576d26586cec64b6116:1ae10b594f09e26a7e902ecbd0600691"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "nonce_hex": "222222222222222222222222",
+    "aad_hex": "",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": ":235c2f27ec4686923ef640aaa7ed8c04"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "1111111111111111111111111111111111111111111111111111111111111111",
+    "nonce_hex": "222222222222222222222222",
+    "aad_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "data_hex": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "3ece6ea5862b16cc66d94a4740b971d49c46fa23e069694dc5e6945a0e2f11ecf19219c36f17f07e3d256ee553a7be4c9e7bbc79c96ff965df404a1acabdff675b:79a31d22958185c6be4c016310792c2c"
+   }
+  },
+  {
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "0000000000000000000000",
+    "aad_hex": "",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

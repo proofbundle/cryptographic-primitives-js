@@ -1,0 +1,103 @@
+{
+ "primitive": "chacha20",
+ "slug": "chacha20",
+ "category": "stream-cipher",
+ "module": "repo/primitives/08-stream-cipher/001-chacha20.js",
+ "ground_truth": {
+  "standard": "RFC 8439",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 1,
+  "adversarial": 2,
+  "hostile": 2
+ },
+ "vectors": [
+  {
+   "id": "gt-rfc8439-block",
+   "source": {
+    "document": "RFC 8439",
+    "citation": "\u00a72.3.2 block function test vector, first 32 bytes"
+   },
+   "input": {
+    "key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "nonce_hex": "000000090000004a00000000",
+    "counter": 1,
+    "data_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "10f1e7e4d13b5915500fdd1fa32071c4c7d1f4c733c068030422aa9ac3d46c4e"
+   },
+   "class": "ground-truth"
+  },
+  {
+   "id": "adv-0",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000",
+    "counter": 7,
+    "data_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "edaab74da1410fc055ea068c99e9260acbe337cf5d3e00e5b3230ffedb0b990787d0c70e0bfe4198ea6758dd5a61fb5fec2df981f31befe153f81d17161784db1c8822d53cd1ee7db532364828bdf404b040a8dcc522f3d3d99aec4b8057edb8500931a2c42d2f0c570847100b5754dafc5fbdb894bbef1a2de1a07f8ba0c4b919301066edbc056b7b481e7a0c46297bbb589d9da5b675a6723e152e5e63a4ce034e9e83e58a013af0e7352fb7908514e3b3d1040d0bb963b3954b636b5fd4bf6d0aadbaf8157d06"
+   }
+  },
+  {
+   "id": "adv-1",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "independent implementation, labelled derived not quoted"
+   },
+   "input": {
+    "key_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "nonce_hex": "ffffffffffffffffffffffff",
+    "counter": 0,
+    "data_hex": "414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "97a775d4abbf96bd7ab9a68558bb36ffc375e7e5dcb456aaea4789b71cde3b5692e70c0ad68850a7d81a2486d277634df77a317f6492951e1eafd1e23aff44749c66017dad5fff03d7923c7079c6e597e133645e33057a249355eae0461d2b8a667e03159b9fb9bbd6135efee3ea500240738bac920bad832da1dacc90bb8b9c2c"
+   }
+  },
+  {
+   "id": "host-short-nonce",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "0000000000000000",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  },
+  {
+   "id": "host-long-key",
+   "class": "hostile",
+   "source": {
+    "document": "interface contract",
+    "citation": "must throw, not produce output"
+   },
+   "input": {
+    "key_hex": "000000000000000000000000000000000000000000000000000000000000000000",
+    "nonce_hex": "000000000000000000000000",
+    "data_hex": ""
+   },
+   "check": {
+    "type": "throws"
+   }
+  }
+ ]
+}

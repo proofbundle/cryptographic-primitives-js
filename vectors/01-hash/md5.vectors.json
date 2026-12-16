@@ -1,0 +1,94 @@
+{
+ "primitive": "md5",
+ "slug": "md5",
+ "category": "01-hash",
+ "module": "repo/primitives/01-hash/027-md5.js",
+ "ground_truth": {
+  "standard": "RFC 1321",
+  "catalog": "2026-11-09 Cryptographic Primitives Catalog"
+ },
+ "counts": {
+  "ground-truth": 3,
+  "adversarial": 1,
+  "hostile": 1
+ },
+ "vectors": [
+  {
+   "id": "gt-empty",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 1321",
+    "citation": "Appendix A.5, empty message"
+   },
+   "input": {
+    "msg_hex": ""
+   },
+   "check": {
+    "type": "equal",
+    "hex": "d41d8cd98f00b204e9800998ecf8427e"
+   }
+  },
+  {
+   "id": "gt-abc",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 1321",
+    "citation": "Appendix A.5, \"abc\""
+   },
+   "input": {
+    "msg_hex": "616263"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "900150983cd24fb0d6963f7d28e17f72"
+   }
+  },
+  {
+   "id": "gt-message-digest",
+   "class": "ground-truth",
+   "source": {
+    "document": "RFC 1321",
+    "citation": "Appendix A.5"
+   },
+   "input": {
+    "msg_hex": "6d65737361676520646967657374"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "f96b697d7cb7938d525a2f31aaf161d0"
+   }
+  },
+  {
+   "id": "adv-node-1000",
+   "class": "adversarial",
+   "source": {
+    "document": "derived (node/openssl)",
+    "citation": "node crypto digest \"md5\" over 1024 bytes"
+   },
+   "input": {
+    "msg_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"
+   },
+   "check": {
+    "type": "equal",
+    "hex": "b2ea9f7fcea831a4a63b213f41a8855b"
+   }
+  },
+  {
+   "id": "host-empty-distinct",
+   "class": "hostile",
+   "source": {
+    "document": "sanity",
+    "citation": "empty input must not equal the abc digest"
+   },
+   "input": {
+    "msg_hex": ""
+   },
+   "input2": {
+    "msg_hex": "616263"
+   },
+   "check": {
+    "type": "distinct"
+   }
+  }
+ ]
+}

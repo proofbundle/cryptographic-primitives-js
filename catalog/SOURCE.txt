@@ -1,0 +1,13 @@
+# Source provenance for the primitive registry
+file: 9396ED40-A9C1-4095-AE07-B60D7EB4D3C7.pdf
+received_from: /tmp/9396ED40-A9C1-4095-AE07-B60D7EB4D3C7.pdf
+bytes: 1631096
+sha256: ceae395c430d1e810733a2f2d9379dec678d40760fe2bf2cccb529d8931803ff
+sha384: 8689d2d27ff53b8334d10b4346a9877731ce19000ed5397c370dae093bd5b9125b12a902556e49af7cd38e86be9b707e
+sha3-384: 78924ea39867fba44b0a076e8e6687aa63ff44c4b453bf2cca59ceed6c293752a5511858d3ea3ff6ea6215c680442b89
+blake3: e361aa034aeaa23be1791b7d29597af80c981ed65873779ce3ae72aebf8a7a29
+pdf_pages: 52
+pdf_created: Tue Nov 17 08:48:54 2026 PST
+pdf_producer: Skia/PDF m157
+extraction: pdftotext -layout (pdftotext version 24.02.0)
+extracted_text: catalog/tor-doc.txt sha256 c87bebd07fde2a545d4670a395a6f185ff5e099548fa5236c91bae84cd04a898
