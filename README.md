@@ -5,7 +5,7 @@ One JS module per primitive in the *2026-11-09 Cryptographic Primitives Catalog*
 
 ## This public copy
 
-Result: `node verify/verify.mjs` runs 612 vectors, 612 pass, 0 fail (ground-truth 75, adversarial 414, hostile 123), after the seal check (2,109 files, sha256, sha384, sha3-384 and BLAKE3 each verified) and the Ed25519 and ECDSA-P256 signature check over `SEAL.json`.
+Result: `node verify/verify.mjs` runs 612 vectors, 612 pass, 0 fail (ground-truth 75, adversarial 414, hostile 123), after the seal check (2,122 files, sha256, sha384, sha3-384 and BLAKE3 each verified) and the Ed25519 and ECDSA-P256 signature check over `SEAL.json`.
 
 This copy differs from the private repository (last commit 2026-12-16T14:58:38-08:00, `SEAL.json` sha256 `a4ec2b03b1c21677e9581c2b799daf006f0e1a2ac5b16e201f09a6ef48d505e7`) in these ways. The seal private key file `keys/identity.json` is replaced by its public half. The estate census (`census/`) and one session transcript under `adopted/C/` are left out. Host paths are replaced by `<host path>`, and personal names by ProofBundle or `[name withheld]`; `redactions.tsv` counts every replacement per file. Because of these changes the repository is resealed: `SEAL.json` is rebuilt over the remaining files with the same four digests per file, its Merkle construction is stated in the file, and it is signed with a new seal key pair generated on 2026-12-17 whose public keys are in `keys/identity.json`.
 
@@ -37,7 +37,7 @@ from, so any claim can be re-derived from the PDF without trusting this parser.
 ## Verification
 
 ```
-node repo/verify/verify.mjs
+node verify/verify.mjs
 ```
 
 Three gates, in order:
